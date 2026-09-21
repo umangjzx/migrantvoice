@@ -1,0 +1,6 @@
+node_modules/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.log
+docs/_verify_unpack/

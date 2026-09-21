@@ -1,0 +1,15 @@
+﻿lang,domain,text,pred_lang_rule,pred_lang_ml,pred_domain_ml,lang_correct_rule,lang_correct_ml,domain_correct
+en,healthcare,The doctor at the clinic near my room refused to see me without an appointment slip.,en,en,healthcare,True,True,True
+en,transport,Every Sunday the shared van to the highway junction is too crowded for me to board.,en,en,transport,True,True,True
+hi,wages,फैक्ट्री मालिक ने इस महीने मेरी पूरी तनख्वाह देने से इनकार कर दिया है।,hi,hi,wages,True,True,True
+hi,housing,बगल वाले कमरे में बिजली नहीं आती और मालिक शिकायत सुनने को तैयार नहीं है।,hi,hi,housing,True,True,True
+bn,legal_aid,একজন দালাল আমার সমস্ত জমানো টাকা নিয়ে পালিয়ে গেছে এবং ফোনও ধরছে না।,bn,bn,legal_aid,True,True,True
+bn,workplace_safety,মেশিনের কাছে কোনো সতর্কতা চিহ্ন নেই এবং একজন সহকর্মী গতকাল হাত কেটে ফেলেছে।,bn,bn,healthcare,True,True,False
+or,govt_schemes,"ମୋ ପିଲାର ଜନ୍ମ ପ୍ରମାଣପତ୍ର ଏଠାରେ ନାହିଁ, ସ୍କୁଲରେ ନାଁ ଲେଖାଇବାକୁ କଣ କରିବି?",or,or,govt_schemes,True,True,True
+or,healthcare,"ରାତିରେ ଜ୍ୱର ବଢିଗଲେ ନିକଟସ୍ଥ କ୍ଲିନିକ୍ ବନ୍ଦ ରହିଥାଏ, ଏହା ପାଇଁ କେଉଁଠି ଯିବି?",or,or,govt_schemes,True,True,False
+mr,employment,ठेकेदाराने माझे ओळखपत्र अजून बनवले नाही आणि साईटवर तेच सतत मागतात.,hi,mr,wages,False,True,False
+mr,transport,गावाकडे जाणाऱ्या शेवटच्या बसचे तिकीट आजकाल आधीच संपलेले असते.,hi,mr,transport,False,True,True
+ta,legal_aid,எனது கையொப்பம் இல்லாமல் ஒரு ஒப்பந்தத்தில் என் பெயரை பயன்படுத்தியிருக்கிறார்கள்.,ta,ta,workplace_safety,True,True,False
+ta,workplace_safety,மேலிடத்தில் இருந்து இறங்கும்போது பாதுகாப்பு கட்டு இல்லாததால் நேற்று ஒருவர் விழுந்தார்.,ta,ta,workplace_safety,True,True,True
+te,govt_schemes,"నా ఆధార్‌లో ఉన్న చిరునామా వేరే రాష్ట్రానిది, ఇక్కడ నమోదు చేసుకోవడం ఎలా?",te,te,govt_schemes,True,True,True
+te,wages,"ప్రతి నెలా జీతం ఇచ్చే తేదీ మారుతూ ఉంటుంది, దీనివల్ల అద్దె కట్టడం కష్టమైంది.",te,te,transport,True,True,False

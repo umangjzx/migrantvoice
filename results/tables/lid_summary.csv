@@ -1,0 +1,5 @@
+split,system,accuracy,macro_precision,macro_recall,macro_f1
+dev,rule_based,0.7523,0.4989,0.6,0.5321
+dev,ml,1.0,1.0,1.0,1.0
+test,rule_based,0.7683,0.5027,0.6,0.5357
+test,ml,1.0,1.0,1.0,1.0

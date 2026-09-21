@@ -1,0 +1,324 @@
+﻿id,domain,template_id,combo_index,lang,text,is_noisy,is_romanised,entities
+0,wages,wages_1,0,en,My employer Sharma Construction has not paid my wages of 5000 rupees for three months.,False,False,"[{'type': 'ORG', 'start': 12, 'end': 31, 'value': 'Sharma Construction', 'slot': 'EMPLOYER'}, {'type': 'MONEY', 'start': 57, 'end': 61, 'value': '5000', 'slot': 'AMOUNT'}, {'type': 'DURATION', 'start': 73, 'end': 85, 'value': 'three months', 'slot': 'DURATION'}]"
+1,wages,wages_1,0,en,hello My employeer Sharma Construction has not paid my wages of 5000 rupees for three months.,True,False,[]
+2,wages,wages_1,0,hi,मेरे मालिक शर्मा कंस्ट्रक्शन ने तीन महीने से मेरी 5000 रुपये मजदूरी नहीं दी है।,False,False,"[{'type': 'ORG', 'start': 11, 'end': 28, 'value': 'शर्मा कंस्ट्रक्शन', 'slot': 'EMPLOYER'}, {'type': 'DURATION', 'start': 32, 'end': 41, 'value': 'तीन महीने', 'slot': 'DURATION'}, {'type': 'MONEY', 'start': 50, 'end': 54, 'value': '5000', 'slot': 'AMOUNT'}]"
+3,wages,wages_1,0,hi,मेरे मालिक शर्मा कंस्ट्रकशन न तीन महने से मेरी 5000 रुपये मजदूरी नहीं दी है,True,False,[]
+4,wages,wages_1,0,bn,আমার মালিক শর্মা কনস্ট্রাকশন তিন মাস ধরে আমার 5000 টাকা মজুরি দেয়নি।,False,False,"[{'type': 'ORG', 'start': 11, 'end': 28, 'value': 'শর্মা কনস্ট্রাকশন', 'slot': 'EMPLOYER'}, {'type': 'DURATION', 'start': 29, 'end': 36, 'value': 'তিন মাস', 'slot': 'DURATION'}, {'type': 'MONEY', 'start': 46, 'end': 50, 'value': '5000', 'slot': 'AMOUNT'}]"
+5,wages,wages_1,0,bn,আমার মালিক শর্মা কনস্ট্রাকশন তিন মাস ধরে আমার 5000 টটাকা মজুরি দেয়নি,True,False,[]
+6,wages,wages_1,0,or,ମୋର ମାଲିକ ଶର୍ମା କନଷ୍ଟ୍ରକ୍ସନ ତିନି ମାସ ଧରି ମୋର 5000 ଟଙ୍କା ମଜୁରି ଦେଇନାହାନ୍ତି।,False,False,"[{'type': 'ORG', 'start': 10, 'end': 27, 'value': 'ଶର୍ମା କନଷ୍ଟ୍ରକ୍ସନ', 'slot': 'EMPLOYER'}, {'type': 'DURATION', 'start': 28, 'end': 36, 'value': 'ତିନି ମାସ', 'slot': 'DURATION'}, {'type': 'MONEY', 'start': 45, 'end': 49, 'value': '5000', 'slot': 'AMOUNT'}]"
+7,wages,wages_1,0,mr,माझ्या मालक शर्मा कन्स्ट्रक्शन यांनी तीन महिने पासून माझी 5000 रुपये मजुरी दिलेली नाही.,False,False,"[{'type': 'ORG', 'start': 12, 'end': 30, 'value': 'शर्मा कन्स्ट्रक्शन', 'slot': 'EMPLOYER'}, {'type': 'DURATION', 'start': 37, 'end': 46, 'value': 'तीन महिने', 'slot': 'DURATION'}, {'type': 'MONEY', 'start': 58, 'end': 62, 'value': '5000', 'slot': 'AMOUNT'}]"
+8,wages,wages_1,0,ta,எனது முதலாளி ஷர்மா கன்ஸ்ட்ரக்ஷன் மூன்று மாதம் ஆக எனக்கு 5000 ரூபாய் சம்பளம் தரவில்லை.,False,False,"[{'type': 'ORG', 'start': 13, 'end': 33, 'value': 'ஷர்மா கன்ஸ்ட்ரக்\u200cஷன்', 'slot': 'EMPLOYER'}, {'type': 'DURATION', 'start': 34, 'end': 46, 'value': 'மூன்று மாதம்', 'slot': 'DURATION'}, {'type': 'MONEY', 'start': 57, 'end': 61, 'value': '5000', 'slot': 'AMOUNT'}]"
+9,wages,wages_1,0,ta,வணக்கம் எனது முதலாளி ஷர்மா கன்ஸ்ட்ரக்ஷன மமூனற மதம் ஆக எனக்கு 5000 ரூபாய சமபளம் தரவிலலை,True,False,[]
+10,wages,wages_1,0,te,నా యజమాని శర్మా కన్స్ట్రక్షన్ మూడు నెలలు నుండి నా 5000 రూపాయల వేతనం ఇవ్వలేదు.,False,False,"[{'type': 'ORG', 'start': 10, 'end': 30, 'value': 'శర్మా కన్\u200cస్ట్రక్షన్', 'slot': 'EMPLOYER'}, {'type': 'DURATION', 'start': 31, 'end': 41, 'value': 'మూడు నెలలు', 'slot': 'DURATION'}, {'type': 'MONEY', 'start': 51, 'end': 55, 'value': '5000', 'slot': 'AMOUNT'}]"
+106,wages,wages_2,4,en,The contractor is paying me only 15000 rupees which is less than the minimum wage.,False,False,"[{'type': 'MONEY', 'start': 33, 'end': 38, 'value': '15000', 'slot': 'AMOUNT'}]"
+107,wages,wages_2,4,hi,ठेकेदार मुझे केवल 15000 रुपये दे रहा है जो न्यूनतम मजदूरी से कम है।,False,False,"[{'type': 'MONEY', 'start': 18, 'end': 23, 'value': '15000', 'slot': 'AMOUNT'}]"
+108,wages,wages_2,4,bn,ঠিকাদার আমাকে মাত্র 15000 টাকা দিচ্ছে যা ন্যূনতম মজুরির চেয়ে কম।,False,False,"[{'type': 'MONEY', 'start': 20, 'end': 25, 'value': '15000', 'slot': 'AMOUNT'}]"
+109,wages,wages_2,4,bn-rom,thikadar amake matr 15000 taka dichchhe ja njoontm mjurir cheye km.,False,True,[]
+110,wages,wages_2,4,or,ଠିକାଦାର ମୋତେ କେବଳ 15000 ଟଙ୍କା ଦେଉଛନ୍ତି ଯାହା ସର୍ବନିମ୍ନ ମଜୁରିଠାରୁ କମ୍।,False,False,"[{'type': 'MONEY', 'start': 18, 'end': 23, 'value': '15000', 'slot': 'AMOUNT'}]"
+111,wages,wages_2,4,mr,ठेकेदार मला फक्त 15000 रुपये देत आहे जे किमान वेतनापेक्षा कमी आहे.,False,False,"[{'type': 'MONEY', 'start': 17, 'end': 22, 'value': '15000', 'slot': 'AMOUNT'}]"
+112,wages,wages_2,4,ta,"ஒப்பந்ததாரர் எனக்கு 15000 ரூபாய் மட்டும் தருகிறார், இது குறைந்தபட்ச ஊதியத்தை விட குறைவு.",False,False,"[{'type': 'MONEY', 'start': 20, 'end': 25, 'value': '15000', 'slot': 'AMOUNT'}]"
+113,wages,wages_2,4,ta,"ஒப்பந்ததரர் எனக்கு 15000 ரூபாய் மட்டும் தருகிறார், இது குறந்தபடச ஊதியத்த விட கறைவு",True,False,[]
+114,wages,wages_2,4,ta-rom,"opapanathathaarara enakakau 15000 raoopaaya madadauma tharaukairaara, ithau kauraainathapadasa oothaiyathathaai vaida kauraaivau.",False,True,[]
+115,wages,wages_2,4,te,"కాంట్రాక్టర్ నాకు 15000 రూపాయలు మాత్రమే ఇస్తున్నాడు, ఇది కనీస వేతనం కంటే తక్కువ.",False,False,"[{'type': 'MONEY', 'start': 18, 'end': 23, 'value': '15000', 'slot': 'AMOUNT'}]"
+116,wages,wages_2,4,te,"కాంట్రాక్టర్ నాకు 15000 రూపాయలు మాత్రమే ఇస్తున్నాడ, ఇది కనీస వతనం కంటే తక్కువ",True,False,[]
+127,wages,wages_3,0,en,I work as a mason but my employer deducted 5000 rupees from my salary without any reason.,False,False,"[{'type': 'OCCUPATION', 'start': 12, 'end': 17, 'value': 'mason', 'slot': 'TRADE'}, {'type': 'MONEY', 'start': 43, 'end': 47, 'value': '5000', 'slot': 'AMOUNT'}]"
+128,wages,wages_3,0,hi,मैं एक राजमिस्त्री के रूप में काम करता हूँ लेकिन मेरे मालिक ने बिना किसी कारण मेरी तनख्वाह से 5000 रुपये काट लिए।,False,False,"[{'type': 'OCCUPATION', 'start': 7, 'end': 18, 'value': 'राजमिस्त्री', 'slot': 'TRADE'}, {'type': 'MONEY', 'start': 94, 'end': 98, 'value': '5000', 'slot': 'AMOUNT'}]"
+129,wages,wages_3,0,bn,আমি একজন রাজমিস্ত্রি হিসেবে কাজ করি কিন্তু আমার মালিক কোনো কারণ ছাড়াই আমার বেতন থেকে 5000 টাকা কেটে নিয়েছে।,False,False,"[{'type': 'OCCUPATION', 'start': 9, 'end': 20, 'value': 'রাজমিস্ত্রি', 'slot': 'TRADE'}, {'type': 'MONEY', 'start': 86, 'end': 90, 'value': '5000', 'slot': 'AMOUNT'}]"
+130,wages,wages_3,0,bn,নমস্কার আমি একজন রাজমিসত্রি হিসেবে কাজ করি কিন্তু আমার মালিক কোনো কারণ ছাড়াই আমার বেতন থেকে 5000 টাকা কেটে নিয়েছে,True,False,[]
+131,wages,wages_3,0,bn-rom,ami ekjn rajmistri hisebe kaaj kri kintu amar malik kono karn chharai amar betn theke 5000 taka kete niyechhe.,False,True,[]
+132,wages,wages_3,0,or,"ମୁଁ ଜଣେ ରାଜମିସ୍ତ୍ରୀ ଭାବରେ କାମ କରେ, କିନ୍ତୁ ମୋର ମାଲିକ କୌଣସି କାରଣ ବିନା ମୋର ଦରମାରୁ 5000 ଟଙ୍କା କାଟି ନେଇଛନ୍ତି।",False,False,"[{'type': 'OCCUPATION', 'start': 8, 'end': 19, 'value': 'ରାଜମିସ୍ତ୍ରୀ', 'slot': 'TRADE'}, {'type': 'MONEY', 'start': 79, 'end': 83, 'value': '5000', 'slot': 'AMOUNT'}]"
+133,wages,wages_3,0,mr,मी गवंडी म्हणून काम करतो पण माझ्या मालकाने विनाकारण माझ्या पगारातून 5000 रुपये कापले.,False,False,"[{'type': 'OCCUPATION', 'start': 3, 'end': 8, 'value': 'गवंडी', 'slot': 'TRADE'}, {'type': 'MONEY', 'start': 68, 'end': 72, 'value': '5000', 'slot': 'AMOUNT'}]"
+134,wages,wages_3,0,mr,मी गवंडी महणून काम करतो पण माझ्य मालकाने विनकारण माझ्या पगारातून 5000 रुपये ककापले,True,False,[]
+135,wages,wages_3,0,ta,"நான் கொத்தனார் ஆக வேலை செய்கிறேன், ஆனால் என் முதலாளி எந்த காரணமும் இல்லாமல் என் சம்பளத்தில் இருந்து 5000 ரூபாய் கழித்துவிட்டார்.",False,False,"[{'type': 'OCCUPATION', 'start': 5, 'end': 14, 'value': 'கொத்தனார்', 'slot': 'TRADE'}, {'type': 'MONEY', 'start': 100, 'end': 104, 'value': '5000', 'slot': 'AMOUNT'}]"
+136,wages,wages_3,0,te,"నేను తాపీ మేస్త్రీ గా పని చేస్తున్నాను, కానీ నా యజమాని ఎలాంటి కారణం లేకుండా నా జీతం నుండి 5000 రూపాయలు తీసివేశారు.",False,False,"[{'type': 'OCCUPATION', 'start': 5, 'end': 18, 'value': 'తాపీ మేస్త్రీ', 'slot': 'TRADE'}, {'type': 'MONEY', 'start': 90, 'end': 94, 'value': '5000', 'slot': 'AMOUNT'}]"
+240,wages,wages_4,5,en,I worked overtime for four months but was not paid extra money.,False,False,"[{'type': 'DURATION', 'start': 22, 'end': 33, 'value': 'four months', 'slot': 'DURATION'}]"
+241,wages,wages_4,5,hi,मैंने चार महीने तक ओवरटाइम काम किया लेकिन मुझे अतिरिक्त पैसा नहीं मिला।,False,False,"[{'type': 'DURATION', 'start': 6, 'end': 15, 'value': 'चार महीने', 'slot': 'DURATION'}]"
+242,wages,wages_4,5,bn,আমি চার মাস ধরে ওভারটাইম কাজ করেছি কিন্তু অতিরিক্ত টাকা পাইনি।,False,False,"[{'type': 'DURATION', 'start': 4, 'end': 11, 'value': 'চার মাস', 'slot': 'DURATION'}]"
+243,wages,wages_4,5,or,ମୁଁ ଚାରି ମାସ ପର୍ଯ୍ୟନ୍ତ ଓଭରଟାଇମ୍ କାମ କରିଛି କିନ୍ତୁ ଅତିରିକ୍ତ ଟଙ୍କା ପାଇନାହିଁ।,False,False,"[{'type': 'DURATION', 'start': 4, 'end': 12, 'value': 'ଚାରି ମାସ', 'slot': 'DURATION'}]"
+244,wages,wages_4,5,mr,मी चार महिने ओव्हरटाईम काम केले पण मला जास्तीचे पैसे मिळाले नाहीत.,False,False,"[{'type': 'DURATION', 'start': 3, 'end': 12, 'value': 'चार महिने', 'slot': 'DURATION'}]"
+245,wages,wages_4,5,ta,"நான் நான்கு மாதம் கூடுதல் நேரம் வேலை செய்தேன், ஆனால் கூடுதல் பணம் தரவில்லை.",False,False,"[{'type': 'DURATION', 'start': 5, 'end': 17, 'value': 'நான்கு மாதம்', 'slot': 'DURATION'}]"
+246,wages,wages_4,5,ta-rom,"naana naanakau maathama kaoodauthala naaerama velai saeyathaaena, aanaala kaoodauthala panam tharavailalaai.",False,True,[]
+247,wages,wages_4,5,te,"నేను నాలుగు నెలలు ఓవర్టైమ్ పని చేశాను, కానీ అదనపు డబ్బు ఇవ్వలేదు.",False,False,"[{'type': 'DURATION', 'start': 5, 'end': 17, 'value': 'నాలుగు నెలలు', 'slot': 'DURATION'}]"
+248,employment,employment_1,0,en,I am looking for work as a mason in Mumbai.,False,False,"[{'type': 'OCCUPATION', 'start': 27, 'end': 32, 'value': 'mason', 'slot': 'TRADE'}, {'type': 'LOCATION', 'start': 36, 'end': 42, 'value': 'Mumbai', 'slot': 'PLACE'}]"
+249,employment,employment_1,0,hi,मैं मुंबई में राजमिस्त्री के रूप में काम खोज रहा हूँ।,False,False,"[{'type': 'LOCATION', 'start': 4, 'end': 9, 'value': 'मुंबई', 'slot': 'PLACE'}, {'type': 'OCCUPATION', 'start': 14, 'end': 25, 'value': 'राजमिस्त्री', 'slot': 'TRADE'}]"
+250,employment,employment_1,0,bn,আমি মুম্বাই এ রাজমিস্ত্রি হিসেবে কাজ খুঁজছি।,False,False,"[{'type': 'LOCATION', 'start': 4, 'end': 11, 'value': 'মুম্বাই', 'slot': 'PLACE'}, {'type': 'OCCUPATION', 'start': 14, 'end': 25, 'value': 'রাজমিস্ত্রি', 'slot': 'TRADE'}]"
+251,employment,employment_1,0,or,ମୁଁ ମୁମ୍ବାଇ ରେ ରାଜମିସ୍ତ୍ରୀ ଭାବରେ କାମ ଖୋଜୁଛି।,False,False,"[{'type': 'LOCATION', 'start': 4, 'end': 11, 'value': 'ମୁମ୍ବାଇ', 'slot': 'PLACE'}, {'type': 'OCCUPATION', 'start': 15, 'end': 26, 'value': 'ରାଜମିସ୍ତ୍ରୀ', 'slot': 'TRADE'}]"
+252,employment,employment_1,0,mr,मी मुंबई मध्ये गवंडी म्हणून काम शोधत आहे.,False,False,"[{'type': 'LOCATION', 'start': 3, 'end': 8, 'value': 'मुंबई', 'slot': 'PLACE'}, {'type': 'OCCUPATION', 'start': 15, 'end': 20, 'value': 'गवंडी', 'slot': 'TRADE'}]"
+253,employment,employment_1,0,mr,साहेब मी मुंबई मधये गवंडी म्हणून काम शोधत आहे,True,False,[]
+254,employment,employment_1,0,ta,நான் மும்பை இல் கொத்தனார் ஆக வேலை தேடுகிறேன்.,False,False,"[{'type': 'LOCATION', 'start': 5, 'end': 11, 'value': 'மும்பை', 'slot': 'PLACE'}, {'type': 'OCCUPATION', 'start': 16, 'end': 25, 'value': 'கொத்தனார்', 'slot': 'TRADE'}]"
+255,employment,employment_1,0,ta,ஐயா நான் மும்பை இல கொதத்தனார் ஆக வேலை தேடுகிறேன்,True,False,[]
+256,employment,employment_1,0,ta-rom,naana maumapaai ila kaothathanaara aaka vaaelaai thaaedaukairaaena.,False,True,[]
+257,employment,employment_1,0,te,నేను ముంబై లో తాపీ మేస్త్రీ గా పని వెతుకుతున్నాను.,False,False,"[{'type': 'LOCATION', 'start': 5, 'end': 10, 'value': 'ముంబై', 'slot': 'PLACE'}, {'type': 'OCCUPATION', 'start': 14, 'end': 27, 'value': 'తాపీ మేస్త్రీ', 'slot': 'TRADE'}]"
+307,employment,employment_2,0,en,The company Sharma Construction did not give me a written contract before hiring me.,False,False,"[{'type': 'ORG', 'start': 12, 'end': 31, 'value': 'Sharma Construction', 'slot': 'EMPLOYER'}]"
+308,employment,employment_2,0,hi,कंपनी शर्मा कंस्ट्रक्शन ने मुझे काम पर रखने से पहले लिखित अनुबंध नहीं दिया।,False,False,"[{'type': 'ORG', 'start': 6, 'end': 23, 'value': 'शर्मा कंस्ट्रक्शन', 'slot': 'EMPLOYER'}]"
+309,employment,employment_2,0,bn,কোম্পানি শর্মা কনস্ট্রাকশন আমাকে নিয়োগ দেওয়ার আগে লিখিত চুক্তি দেয়নি।,False,False,"[{'type': 'ORG', 'start': 9, 'end': 26, 'value': 'শর্মা কনস্ট্রাকশন', 'slot': 'EMPLOYER'}]"
+310,employment,employment_2,0,or,କମ୍ପାନୀ ଶର୍ମା କନଷ୍ଟ୍ରକ୍ସନ ମୋତେ ନିଯୁକ୍ତ କରିବା ପୂର୍ବରୁ ଲିଖିତ ଚୁକ୍ତିନାମା ଦେଇନଥିଲେ।,False,False,"[{'type': 'ORG', 'start': 8, 'end': 25, 'value': 'ଶର୍ମା କନଷ୍ଟ୍ରକ୍ସନ', 'slot': 'EMPLOYER'}]"
+311,employment,employment_2,0,mr,कंपनी शर्मा कन्स्ट्रक्शन ने मला कामावर घेण्यापूर्वी लिखित करार दिला नाही.,False,False,"[{'type': 'ORG', 'start': 6, 'end': 24, 'value': 'शर्मा कन्स्ट्रक्शन', 'slot': 'EMPLOYER'}]"
+312,employment,employment_2,0,ta,ஷர்மா கன்ஸ்ட்ரக்ஷன் நிறுவனம் என்னை பணியில் அமர்த்தும் முன் எழுத்துப்பூர்வ ஒப்பந்தம் தரவில்லை.,False,False,"[{'type': 'ORG', 'start': 0, 'end': 20, 'value': 'ஷர்மா கன்ஸ்ட்ரக்\u200cஷன்', 'slot': 'EMPLOYER'}]"
+313,employment,employment_2,0,te,శర్మా కన్స్ట్రక్షన్ కంపెనీ నన్ను నియమించే ముందు లిఖితపూర్వక ఒప్పందం ఇవ్వలేదు.,False,False,"[{'type': 'ORG', 'start': 0, 'end': 20, 'value': 'శర్మా కన్\u200cస్ట్రక్షన్', 'slot': 'EMPLOYER'}]"
+383,employment,employment_3,2,en,I need help to register for a labour card to get formal employment.,False,False,"[{'type': 'DOCUMENT', 'start': 30, 'end': 41, 'value': 'labour card', 'slot': 'DOC'}]"
+384,employment,employment_3,2,hi,मुझे औपचारिक रोजगार पाने के लिए लेबर कार्ड बनवाने में मदद चाहिए।,False,False,"[{'type': 'DOCUMENT', 'start': 32, 'end': 42, 'value': 'लेबर कार्ड', 'slot': 'DOC'}]"
+385,employment,employment_3,2,hi-rom,mujhe aupcharik rojgar pane ke lie lebr card bnvane men mdd chahie.,False,True,[]
+386,employment,employment_3,2,bn,আনুষ্ঠানিক কর্মসংস্থান পেতে আমার লেবার কার্ড তৈরি করতে সাহায্য প্রয়োজন।,False,False,"[{'type': 'DOCUMENT', 'start': 33, 'end': 44, 'value': 'লেবার কার্ড', 'slot': 'DOC'}]"
+387,employment,employment_3,2,bn,নমস্কার আনুষ্ঠানক কর্মসংস্থান পেতে আমার লেবার কার্ড তৈরি করতে সাহায্য প্রয়োজন,True,False,[]
+388,employment,employment_3,2,bn-rom,anushthanik krmsngsthan pete amar lebar card toiri krte sahajj pryojn.,False,True,[]
+389,employment,employment_3,2,or,ମୋତେ ଆନୁଷ୍ଠାନିକ ନିଯୁକ୍ତି ପାଇବା ପାଇଁ ଶ୍ରମିକ କାର୍ଡ ପ୍ରସ୍ତୁତ କରିବାରେ ସାହାଯ୍ୟ ଆବଶ୍ୟକ।,False,False,"[{'type': 'DOCUMENT', 'start': 36, 'end': 48, 'value': 'ଶ୍ରମିକ କାର୍ଡ', 'slot': 'DOC'}]"
+390,employment,employment_3,2,mr,मला औपचारिक रोजगार मिळवण्यासाठी लेबर कार्ड बनवण्यासाठी मदत हवी आहे.,False,False,"[{'type': 'DOCUMENT', 'start': 32, 'end': 42, 'value': 'लेबर कार्ड', 'slot': 'DOC'}]"
+391,employment,employment_3,2,mr,मला औपचारिक ररोजगार मळवण्यासाठी लबर कर्ड बनवण्यसाठी मदत हव आहे,True,False,[]
+392,employment,employment_3,2,ta,முறையான வேலைவாய்ப்பு பெற தொழிலாளர் அட்டை பதிவு செய்ய எனக்கு உதவி தேவை.,False,False,"[{'type': 'DOCUMENT', 'start': 25, 'end': 40, 'value': 'தொழிலாளர் அட்டை', 'slot': 'DOC'}]"
+393,employment,employment_3,2,ta-rom,mauraaiyaana vaaelaaivaayapapau paera thaozhailaalara card pathaivau saeyaya enakakau uthavai thaaevaai.,False,True,[]
+394,employment,employment_3,2,te,నాకు అధికారిక ఉద్యోగం పొందడానికి కార్మిక కార్డు నమోదు చేసుకోవడానికి సహాయం అవసరం.,False,False,"[{'type': 'DOCUMENT', 'start': 33, 'end': 47, 'value': 'కార్మిక కార్డు', 'slot': 'DOC'}]"
+395,employment,employment_3,2,te,నాకు అధికారక ఉద్యోగం పొందడానికి కకార్మిక కార్డు నమోదు చేసుకోవడానికి సహాయం అవసరం,True,False,[]
+422,employment,employment_4,0,en,I was terminated by Sharma Construction after three months without any notice.,False,False,"[{'type': 'ORG', 'start': 20, 'end': 39, 'value': 'Sharma Construction', 'slot': 'EMPLOYER'}, {'type': 'DURATION', 'start': 46, 'end': 58, 'value': 'three months', 'slot': 'DURATION'}]"
+423,employment,employment_4,0,hi,तीन महीने बाद शर्मा कंस्ट्रक्शन ने मुझे बिना किसी सूचना के नौकरी से निकाल दिया।,False,False,"[{'type': 'DURATION', 'start': 0, 'end': 9, 'value': 'तीन महीने', 'slot': 'DURATION'}, {'type': 'ORG', 'start': 14, 'end': 31, 'value': 'शर्मा कंस्ट्रक्शन', 'slot': 'EMPLOYER'}]"
+424,employment,employment_4,0,hi,नमस्ते तीन महीने बद शर्मा कंस्ट्रक्शन न मुझे बना किसी सूचना के नकरी से निकाल दिया,True,False,[]
+425,employment,employment_4,0,hi-rom,teen mheene bad shrma knstrkshn ne mujhe bina kisee soochna ke naukree se nikal diya.,False,True,[]
+426,employment,employment_4,0,bn,তিন মাস পরে শর্মা কনস্ট্রাকশন আমাকে কোনো নোটিশ ছাড়াই চাকরি থেকে বের করে দিয়েছে।,False,False,"[{'type': 'DURATION', 'start': 0, 'end': 7, 'value': 'তিন মাস', 'slot': 'DURATION'}, {'type': 'ORG', 'start': 12, 'end': 29, 'value': 'শর্মা কনস্ট্রাকশন', 'slot': 'EMPLOYER'}]"
+427,employment,employment_4,0,bn-rom,tin mas pre shrma knstrakshn amake kono notish chharai chakri theke ber kre diyechhe.,False,True,[]
+428,employment,employment_4,0,or,ତିନି ମାସ ପରେ ଶର୍ମା କନଷ୍ଟ୍ରକ୍ସନ ମୋତେ କୌଣସି ସୂଚନା ବିନା ଚାକିରିରୁ ବାହାର କରିଦେଲେ।,False,False,"[{'type': 'DURATION', 'start': 0, 'end': 8, 'value': 'ତିନି ମାସ', 'slot': 'DURATION'}, {'type': 'ORG', 'start': 13, 'end': 30, 'value': 'ଶର୍ମା କନଷ୍ଟ୍ରକ୍ସନ', 'slot': 'EMPLOYER'}]"
+429,employment,employment_4,0,mr,तीन महिने नंतर शर्मा कन्स्ट्रक्शन ने मला कोणतीही सूचना न देता कामावरून काढले.,False,False,"[{'type': 'DURATION', 'start': 0, 'end': 9, 'value': 'तीन महिने', 'slot': 'DURATION'}, {'type': 'ORG', 'start': 15, 'end': 33, 'value': 'शर्मा कन्स्ट्रक्शन', 'slot': 'EMPLOYER'}]"
+430,employment,employment_4,0,ta,மூன்று மாதம் கழித்து ஷர்மா கன்ஸ்ட்ரக்ஷன் எந்த அறிவிப்பும் இல்லாமல் என்னை வேலையிலிருந்து நீக்கிவிட்டார்.,False,False,"[{'type': 'DURATION', 'start': 0, 'end': 12, 'value': 'மூன்று மாதம்', 'slot': 'DURATION'}, {'type': 'ORG', 'start': 21, 'end': 41, 'value': 'ஷர்மா கன்ஸ்ட்ரக்\u200cஷன்', 'slot': 'EMPLOYER'}]"
+431,employment,employment_4,0,te,మూడు నెలలు తర్వాత శర్మా కన్స్ట్రక్షన్ ఎలాంటి నోటీసు ఇవ్వకుండా నన్ను ఉద్యోగం నుండి తీసివేసారు.,False,False,"[{'type': 'DURATION', 'start': 0, 'end': 10, 'value': 'మూడు నెలలు', 'slot': 'DURATION'}, {'type': 'ORG', 'start': 18, 'end': 38, 'value': 'శర్మా కన్\u200cస్ట్రక్షన్', 'slot': 'EMPLOYER'}]"
+527,healthcare,healthcare_1,4,en,I am sick and need to find a government hospital in Surat.,False,False,"[{'type': 'LOCATION', 'start': 52, 'end': 57, 'value': 'Surat', 'slot': 'PLACE'}]"
+528,healthcare,healthcare_1,4,hi,मैं बीमार हूँ और मुझे सूरत में सरकारी अस्पताल ढूंढना है।,False,False,"[{'type': 'LOCATION', 'start': 22, 'end': 26, 'value': 'सूरत', 'slot': 'PLACE'}]"
+529,healthcare,healthcare_1,4,hi-rom,main beemar hoon aur mujhe soort men srkaree asptal dhoondhna hai.,False,True,[]
+530,healthcare,healthcare_1,4,bn,আমি অসুস্থ এবং সুরাট এ একটি সরকারি হাসপাতাল খুঁজতে চাই।,False,False,"[{'type': 'LOCATION', 'start': 15, 'end': 20, 'value': 'সুরাট', 'slot': 'PLACE'}]"
+531,healthcare,healthcare_1,4,bn-rom,ami osusth ebng surat e ekti srkari hospital khunjte chai.,False,True,[]
+532,healthcare,healthcare_1,4,or,ମୁଁ ଅସୁସ୍ଥ ଅଛି ଏବଂ ସୁରଟ ରେ ଏକ ସରକାରୀ ଡାକ୍ତରଖାନା ଖୋଜିବାକୁ ଚାହୁଁଛି।,False,False,"[{'type': 'LOCATION', 'start': 19, 'end': 23, 'value': 'ସୁରଟ', 'slot': 'PLACE'}]"
+533,healthcare,healthcare_1,4,mr,मी आजारी आहे आणि मला सुरत मध्ये सरकारी रुग्णालय शोधायचे आहे.,False,False,"[{'type': 'LOCATION', 'start': 21, 'end': 25, 'value': 'सुरत', 'slot': 'PLACE'}]"
+534,healthcare,healthcare_1,4,ta,"நான் உடல்நலமில்லாமல் இருக்கிறேன், சூரத் இல் அரசு மருத்துவமனை தேட வேண்டும்.",False,False,"[{'type': 'LOCATION', 'start': 34, 'end': 39, 'value': 'சூரத்', 'slot': 'PLACE'}]"
+535,healthcare,healthcare_1,4,ta,"நான் உடல்நலமில்லாமல இருக்கிறேன், சூரத் இல அரசு மருததுவமனை தட வேண்டும்",True,False,[]
+536,healthcare,healthcare_1,4,te,"నేను అనారోగ్యంతో ఉన్నాను, సూరత్ లో ప్రభుత్వ ఆసుపత్రిని కనుగొనాలి.",False,False,"[{'type': 'LOCATION', 'start': 26, 'end': 31, 'value': 'సూరత్', 'slot': 'PLACE'}]"
+537,healthcare,healthcare_1,4,te,"నేను అనారోగ్యంతో ఉన్నాను, సూరత్ లో ప్రభుత్వ ఆసపతరిని కనుగొనాలలి",True,False,[]
+548,healthcare,healthcare_2,0,en,How can I use my Ayushman Bharat card to get free treatment?,False,False,"[{'type': 'SCHEME', 'start': 17, 'end': 32, 'value': 'Ayushman Bharat', 'slot': 'SCHEME'}]"
+549,healthcare,healthcare_2,0,hi,मैं मुफ्त इलाज पाने के लिए अपने आयुष्मान भारत कार्ड का उपयोग कैसे कर सकता हूँ?,False,False,"[{'type': 'SCHEME', 'start': 32, 'end': 45, 'value': 'आयुष्मान भारत', 'slot': 'SCHEME'}]"
+550,healthcare,healthcare_2,0,bn,আমি বিনামূল্যে চিকিৎসা পেতে আমার আয়ুষ্মান ভারত কার্ড কীভাবে ব্যবহার করতে পারি?,False,False,"[{'type': 'SCHEME', 'start': 33, 'end': 47, 'value': 'আয়ুষ্মান ভারত', 'slot': 'SCHEME'}]"
+551,healthcare,healthcare_2,0,or,ମୁଁ ଅଣନେଇ ଚିକିତ୍ସା ପାଇବାକୁ ମୋର ଆୟୁଷ୍ମାନ ଭାରତ କାର୍ଡ କିପରି ବ୍ୟବହାର କରିପାରିବି?,False,False,"[{'type': 'SCHEME', 'start': 31, 'end': 44, 'value': 'ଆୟୁଷ୍ମାନ ଭାରତ', 'slot': 'SCHEME'}]"
+552,healthcare,healthcare_2,0,mr,मी मोफत उपचार मिळवण्यासाठी माझे आयुष्मान भारत कार्ड कसे वापरू शकतो?,False,False,"[{'type': 'SCHEME', 'start': 32, 'end': 45, 'value': 'आयुष्मान भारत', 'slot': 'SCHEME'}]"
+553,healthcare,healthcare_2,0,mr,मी मोफत उपचार मिळवण्यासाठी माझे आयुषमान भारत कार्ड कसे वापरू शकतो?,True,False,[]
+554,healthcare,healthcare_2,0,ta,இலவச சிகிச்சை பெற எனது ஆயுஷ்மான் பாரத் அட்டையை நான் எப்படி பயன்படுத்தலாம்?,False,False,"[{'type': 'SCHEME', 'start': 23, 'end': 38, 'value': 'ஆயுஷ்மான் பாரத்', 'slot': 'SCHEME'}]"
+555,healthcare,healthcare_2,0,ta-rom,ilavasa saikaisasaai paera enathau aayaushamaana paaratha adadaaiyaai naana epapadai payanapadauthathalaama?,False,True,[]
+556,healthcare,healthcare_2,0,te,ఉచిత చికిత్స పొందడానికి నా ఆయుష్మాన్ భారత్ కార్డును నేను ఎలా ఉపయోగించగలను?,False,False,"[{'type': 'SCHEME', 'start': 27, 'end': 42, 'value': 'ఆయుష్మాన్ భారత్', 'slot': 'SCHEME'}]"
+625,healthcare,healthcare_3,2,en,My wife is pregnant and needs maternity care for the next six months.,False,False,"[{'type': 'DURATION', 'start': 58, 'end': 68, 'value': 'six months', 'slot': 'DURATION'}]"
+627,healthcare,healthcare_3,2,hi,मेरी पत्नी गर्भवती है और उसे अगले छह महीने तक प्रसव देखभाल चाहिए।,False,False,"[{'type': 'DURATION', 'start': 34, 'end': 42, 'value': 'छह महीने', 'slot': 'DURATION'}]"
+628,healthcare,healthcare_3,2,bn,আমার স্ত্রী গর্ভবতী এবং তার পরবর্তী ছয় মাস ধরে প্রসূতি সেবা প্রয়োজন।,False,False,"[{'type': 'DURATION', 'start': 36, 'end': 43, 'value': 'ছয় মাস', 'slot': 'DURATION'}]"
+629,healthcare,healthcare_3,2,bn,আমার স্ত্রী গর্ভভবতী এবং তার পরবর্তী ছয় মাস ধরে প্রসূতি সেবা প্রয়োজন,True,False,[]
+630,healthcare,healthcare_3,2,or,ମୋର ପତ୍ନୀ ଗର୍ଭବତୀ ଏବଂ ତାଙ୍କୁ ଆସନ୍ତା ଛଅ ମାସ ପର୍ଯ୍ୟନ୍ତ ପ୍ରସୂତି ସେବା ଆବଶ୍ୟକ।,False,False,"[{'type': 'DURATION', 'start': 36, 'end': 42, 'value': 'ଛଅ ମାସ', 'slot': 'DURATION'}]"
+631,healthcare,healthcare_3,2,mr,माझी पत्नी गर्भवती आहे आणि तिला पुढील सहा महिने प्रसूती काळजीची गरज आहे.,False,False,"[{'type': 'DURATION', 'start': 38, 'end': 47, 'value': 'सहा महिने', 'slot': 'DURATION'}]"
+632,healthcare,healthcare_3,2,ta,"என் மனைவி கர்ப்பமாக இருக்கிறார், அடுத்த ஆறு மாதம் க்கு பிரசவ பராமரிப்பு தேவை.",False,False,"[{'type': 'DURATION', 'start': 40, 'end': 49, 'value': 'ஆறு மாதம்', 'slot': 'DURATION'}]"
+633,healthcare,healthcare_3,2,te,"నా భార్య గర్భవతి, ఆమెకు వచ్చే ఆరు నెలలు ప్రసూతి సంరక్షణ అవసరం.",False,False,"[{'type': 'DURATION', 'start': 30, 'end': 39, 'value': 'ఆరు నెలలు', 'slot': 'DURATION'}]"
+634,healthcare,healthcare_3,2,te,"అయ్యా నా భార్య గర్భవవతి, ఆమెకు వచచ్చే ఆరు నెలలు ప్రసూతి సంరక్షణ అవసరం",True,False,[]
+691,healthcare,healthcare_4,3,en,I got injured at work and Kumar Contractor refused to pay for my medicines.,False,False,"[{'type': 'ORG', 'start': 26, 'end': 42, 'value': 'Kumar Contractor', 'slot': 'EMPLOYER'}]"
+692,healthcare,healthcare_4,3,hi,मुझे काम पर चोट लगी और कुमार ठेकेदार ने मेरी दवाइयों का पैसा देने से मना कर दिया।,False,False,"[{'type': 'ORG', 'start': 23, 'end': 36, 'value': 'कुमार ठेकेदार', 'slot': 'EMPLOYER'}]"
+693,healthcare,healthcare_4,3,hi-rom,mujhe kaam pr chot lgee aur kumar thekedar ne meree dvaiyon ka paisa dene se mna kr diya.,False,True,[]
+694,healthcare,healthcare_4,3,bn,আমি কাজে আঘাত পেয়েছি এবং কুমার ঠিকাদার আমার ওষুধের টাকা দিতে অস্বীকার করেছে।,False,False,"[{'type': 'ORG', 'start': 26, 'end': 39, 'value': 'কুমার ঠিকাদার', 'slot': 'EMPLOYER'}]"
+695,healthcare,healthcare_4,3,or,ମୁଁ କାମରେ ଆଘାତ ପାଇଛି ଏବଂ କୁମାର ଠିକାଦାର ମୋର ଔଷଧ ପାଇଁ ଟଙ୍କା ଦେବାକୁ ମନା କରିଦେଲେ।,False,False,"[{'type': 'ORG', 'start': 25, 'end': 38, 'value': 'କୁମାର ଠିକାଦାର', 'slot': 'EMPLOYER'}]"
+696,healthcare,healthcare_4,3,or,ମୁଁ କାମରେ ଆଘାତ ପାଇଛଛି ଏବଂ କୁମାର ଠିକାଦାର ମୋର ଔଷଧ ପାଇଁ ଟଙ୍କା ଦେବାକୁ ମନା କରଦେଲେ,True,False,[]
+697,healthcare,healthcare_4,3,mr,मला कामावर दुखापत झाली आणि कुमार ठेकेदार ने माझ्या औषधांचे पैसे देण्यास नकार दिला.,False,False,"[{'type': 'ORG', 'start': 27, 'end': 40, 'value': 'कुमार ठेकेदार', 'slot': 'EMPLOYER'}]"
+698,healthcare,healthcare_4,3,mr,जी मला कामावर दखापत झाली आणि कुमार ठेकेदार ने माझ्य औषधांचे पैसे देण्यास नकार दिला,True,False,[]
+699,healthcare,healthcare_4,3,ta,"நான் வேலையில் காயமடைந்தேன், குமார் ஒப்பந்ததாரர் எனது மருந்துகளுக்கு பணம் தர மறுத்தார்.",False,False,"[{'type': 'ORG', 'start': 28, 'end': 47, 'value': 'குமார் ஒப்பந்ததாரர்', 'slot': 'EMPLOYER'}]"
+700,healthcare,healthcare_4,3,ta,"சார் நான் வேலையில் காயமடைந்தேன், குமார் ஒப்பந்ததாரர் எனது மருநதுகளுக்கு பணம் தர மறுத்தார்",True,False,[]
+701,healthcare,healthcare_4,3,te,"నాకు పనిలో గాయం అయింది, కుమార్ కాంట్రాక్టర్ నా మందుల కోసం డబ్బు ఇవ్వడానికి నిరాకరించారు.",False,False,"[{'type': 'ORG', 'start': 24, 'end': 43, 'value': 'కుమార్ కాంట్రాక్టర్', 'slot': 'EMPLOYER'}]"
+732,housing,housing_1,1,en,My landlord is asking for 12000 rupees as deposit which I cannot afford.,False,False,"[{'type': 'MONEY', 'start': 26, 'end': 31, 'value': '12000', 'slot': 'AMOUNT'}]"
+733,housing,housing_1,1,en,sir My landlord is asking for 12000 rupess as deposit which I cannot afford.,True,False,[]
+734,housing,housing_1,1,hi,मेरा मकान मालिक जमा राशि के रूप में 12000 रुपये मांग रहा है जो मैं नहीं दे सकता।,False,False,"[{'type': 'MONEY', 'start': 36, 'end': 41, 'value': '12000', 'slot': 'AMOUNT'}]"
+735,housing,housing_1,1,hi-rom,mera mkan malik jma rashi ke roop men 12000 rupye mang rha hai jo main nheen de skta.,False,True,[]
+736,housing,housing_1,1,bn,আমার বাড়িওয়ালা জমা হিসেবে 12000 টাকা চাইছে যা আমি দিতে পারছি না।,False,False,"[{'type': 'MONEY', 'start': 28, 'end': 33, 'value': '12000', 'slot': 'AMOUNT'}]"
+737,housing,housing_1,1,or,ମୋର ମାଲିକ ଜାମାନତ ଭାବରେ 12000 ଟଙ୍କା ମାଗୁଛନ୍ତି ଯାହା ମୁଁ ଦେଇ ପାରିବି ନାହିଁ।,False,False,"[{'type': 'MONEY', 'start': 23, 'end': 28, 'value': '12000', 'slot': 'AMOUNT'}]"
+738,housing,housing_1,1,or,ସାର ମର ମାଲିକ ଜାମାନତ ଭାବରେ 12000 ଟଙ୍କା ମାଗୁଛନ୍ତି ଯାହା ମୁଁ ଦେଇ ପାରବି ନହିଁ,True,False,[]
+739,housing,housing_1,1,mr,माझा घरमालक अनामत रक्कम म्हणून 12000 रुपये मागत आहे जे मी देऊ शकत नाही.,False,False,"[{'type': 'MONEY', 'start': 31, 'end': 36, 'value': '12000', 'slot': 'AMOUNT'}]"
+740,housing,housing_1,1,mr,माझ घरमालक अनामत रक्कमम म्हणूनन 12000 रुपये मागत आहे जे म देऊ शकत नाही,True,False,[]
+741,housing,housing_1,1,ta,"எனது வீட்டுக்காரர் வைப்புத்தொகையாக 12000 ரூபாய் கேட்கிறார், அதை என்னால் தர முடியாது.",False,False,"[{'type': 'MONEY', 'start': 35, 'end': 40, 'value': '12000', 'slot': 'AMOUNT'}]"
+742,housing,housing_1,1,te,"నా ఇంటి యజమాని డిపాజిట్గా 12000 రూపాయలు అడుగుతున్నారు, అది నేను ఇవ్వలేను.",False,False,"[{'type': 'MONEY', 'start': 27, 'end': 32, 'value': '12000', 'slot': 'AMOUNT'}]"
+743,housing,housing_1,1,te,"నా ఇంటి యజమాని డిపాజిట్గా 12000 రూపాయలు అడుగుతున్నారు, అది నేను ఇవ్వలేను",True,False,[]
+789,housing,housing_2,1,en,There is no clean water or toilet in the labour camp at Delhi.,False,False,"[{'type': 'LOCATION', 'start': 56, 'end': 61, 'value': 'Delhi', 'slot': 'PLACE'}]"
+790,housing,housing_2,1,en,sir There is no clean water or toilet in the labor camp at Delhi.,True,False,[]
+791,housing,housing_2,1,hi,दिल्ली के लेबर कैंप में साफ पानी या शौचालय नहीं है।,False,False,"[{'type': 'LOCATION', 'start': 0, 'end': 6, 'value': 'दिल्ली', 'slot': 'PLACE'}]"
+792,housing,housing_2,1,bn,দিল্লি এর লেবার ক্যাম্পে পরিষ্কার পানি বা টয়লেট নেই।,False,False,"[{'type': 'LOCATION', 'start': 0, 'end': 6, 'value': 'দিল্লি', 'slot': 'PLACE'}]"
+793,housing,housing_2,1,or,ଦିଲ୍ଲୀ ର ଶ୍ରମିକ କ୍ୟାମ୍ପରେ ସଫା ପାଣି ବା ଶୌଚାଳୟ ନାହିଁ।,False,False,"[{'type': 'LOCATION', 'start': 0, 'end': 6, 'value': 'ଦିଲ୍ଲୀ', 'slot': 'PLACE'}]"
+794,housing,housing_2,1,mr,दिल्ली येथील लेबर कॅम्पमध्ये स्वच्छ पाणी किंवा शौचालय नाही.,False,False,"[{'type': 'LOCATION', 'start': 0, 'end': 6, 'value': 'दिल्ली', 'slot': 'PLACE'}]"
+795,housing,housing_2,1,mr,दिल्ली येथील लेबर कॅमम्पमध्ये स्वचछ पाणी किंवा शौचालय नाही,True,False,[]
+796,housing,housing_2,1,ta,டெல்லி இல் உள்ள தொழிலாளர் முகாமில் சுத்தமான தண்ணீர் அல்லது கழிப்பறை இல்லை.,False,False,"[{'type': 'LOCATION', 'start': 0, 'end': 6, 'value': 'டெல்லி', 'slot': 'PLACE'}]"
+797,housing,housing_2,1,te,ఢిల్లీ లోని లేబర్ క్యాంప్లో శుభ్రమైన నీరు లేదా మరుగుదొడ్డి లేదు.,False,False,"[{'type': 'LOCATION', 'start': 0, 'end': 6, 'value': 'ఢిల్లీ', 'slot': 'PLACE'}]"
+798,housing,housing_2,1,te,ఢిల్లీ లోని లేబర క్యాంప్లో శుభ్రమైన నీరు లేదా మరుగుదొడ్డి లలద,True,False,[]
+894,housing,housing_3,5,en,My employer is threatening to evict me from the worker shelter within four months.,False,False,"[{'type': 'DURATION', 'start': 70, 'end': 81, 'value': 'four months', 'slot': 'DURATION'}]"
+895,housing,housing_3,5,hi,मेरा मालिक चार महीने के भीतर मुझे मजदूर आश्रय से बेदखल करने की धमकी दे रहा है।,False,False,"[{'type': 'DURATION', 'start': 11, 'end': 20, 'value': 'चार महीने', 'slot': 'DURATION'}]"
+896,housing,housing_3,5,bn,আমার মালিক চার মাস এর মধ্যে আমাকে শ্রমিক আশ্রয় থেকে উচ্ছেদ করার হুমকি দিচ্ছে।,False,False,"[{'type': 'DURATION', 'start': 11, 'end': 18, 'value': 'চার মাস', 'slot': 'DURATION'}]"
+897,housing,housing_3,5,bn,নমস্কার আমর মালিক চার মাস এর মধ্যে আমাকে শ্রমক আশ্রয় থকে উচচ্ছেদ করার হুমকি দিচ্ছে,True,False,[]
+898,housing,housing_3,5,or,ମୋର ମାଲିକ ଚାରି ମାସ ମଧ୍ୟରେ ମୋତେ ଶ୍ରମିକ ଆଶ୍ରୟସ୍ଥଳୀରୁ ବାହାର କରିଦେବାକୁ ଧମକ ଦେଉଛନ୍ତି।,False,False,"[{'type': 'DURATION', 'start': 10, 'end': 18, 'value': 'ଚାରି ମାସ', 'slot': 'DURATION'}]"
+899,housing,housing_3,5,mr,माझा मालक चार महिने च्या आत मला कामगार निवासातून बाहेर काढण्याची धमकी देत आहे.,False,False,"[{'type': 'DURATION', 'start': 10, 'end': 19, 'value': 'चार महिने', 'slot': 'DURATION'}]"
+900,housing,housing_3,5,mr,जी माझा मालक चार महिने च्या आत मला कामगार निवासातून बाहहेर काढण्याची धधमक देत आहे,True,False,[]
+901,housing,housing_3,5,ta,என் முதலாளி நான்கு மாதம் க்குள் தொழிலாளர் தங்குமிடத்தில் இருந்து என்னை வெளியேற்ற மிரட்டுகிறார்.,False,False,"[{'type': 'DURATION', 'start': 12, 'end': 24, 'value': 'நான்கு மாதம்', 'slot': 'DURATION'}]"
+902,housing,housing_3,5,te,నా యజమాని నాలుగు నెలలు లో నన్ను కార్మిక నివాసం నుండి తొలగిస్తానని బెదిరిస్తున్నారు.,False,False,"[{'type': 'DURATION', 'start': 10, 'end': 22, 'value': 'నాలుగు నెలలు', 'slot': 'DURATION'}]"
+920,housing,housing_4,2,en,Star Textiles charges very high rent for a small room shared by many workers.,False,False,"[{'type': 'ORG', 'start': 0, 'end': 13, 'value': 'Star Textiles', 'slot': 'EMPLOYER'}]"
+921,housing,housing_4,2,hi,स्टार टेक्सटाइल्स कई मजदूरों द्वारा साझा किए गए एक छोटे कमरे के लिए बहुत ऊंचा किराया लेता है।,False,False,"[{'type': 'ORG', 'start': 0, 'end': 17, 'value': 'स्टार टेक्सटाइल्स', 'slot': 'EMPLOYER'}]"
+922,housing,housing_4,2,bn,স্টার টেক্সটাইলস অনেক শ্রমিকের ভাগে থাকা একটি ছোট ঘরের জন্য অনেক বেশি ভাড়া নেয়।,False,False,"[{'type': 'ORG', 'start': 0, 'end': 16, 'value': 'স্টার টেক্সটাইলস', 'slot': 'EMPLOYER'}]"
+923,housing,housing_4,2,or,ଷ୍ଟାର ଟେକ୍ସଟାଇଲ୍ସ ଅନେକ ଶ୍ରମିକ ମିଶି ରହୁଥିବା ଏକ ଛୋଟ କୋଠରୀ ପାଇଁ ବହୁତ ଅଧିକ ଭଡ଼ା ନେଉଛନ୍ତି।,False,False,"[{'type': 'ORG', 'start': 0, 'end': 17, 'value': 'ଷ୍ଟାର ଟେକ୍ସଟାଇଲ୍ସ', 'slot': 'EMPLOYER'}]"
+924,housing,housing_4,2,mr,स्टार टेक्सटाइल्स अनेक कामगार एकत्र राहत असलेल्या लहान खोलीसाठी खूप जास्त भाडे घेतो.,False,False,"[{'type': 'ORG', 'start': 0, 'end': 17, 'value': 'स्टार टेक्सटाइल्स', 'slot': 'EMPLOYER'}]"
+925,housing,housing_4,2,ta,பல தொழிலாளர்கள் பகிர்ந்து கொள்ளும் ஒரு சிறிய அறைக்கு ஸ்டார் டெக்ஸ்டைல்ஸ் அதிக வாடகை வசூலிக்கிறார்.,False,False,"[{'type': 'ORG', 'start': 53, 'end': 72, 'value': 'ஸ்டார் டெக்ஸ்டைல்ஸ்', 'slot': 'EMPLOYER'}]"
+926,housing,housing_4,2,ta,வணக்கம் பல தொழிலாளர்கள் பகிரர்ந்து கொள்ளும் ஒரு சிறிய அறைக்கு ஸ்டர் டெக்ஸ்டைல்ஸ் அதிக வாடகை வசூலிக்கிறார,True,False,[]
+927,housing,housing_4,2,te,చాలా మంది కార్మికులు కలిసి ఉండే చిన్న గదికి స్టార్ టెక్స్టైల్స్ చాలా ఎక్కువ అద్దె వసూలు చేస్తున్నారు.,False,False,"[{'type': 'ORG', 'start': 44, 'end': 64, 'value': 'స్టార్ టెక్స్\u200cటైల్స్', 'slot': 'EMPLOYER'}]"
+985,legal_aid,legal_aid_1,2,en,An agent took away my labour card and is not returning it.,False,False,"[{'type': 'DOCUMENT', 'start': 22, 'end': 33, 'value': 'labour card', 'slot': 'DOC'}]"
+986,legal_aid,legal_aid_1,2,hi,एक एजेंट ने मेरा लेबर कार्ड ले लिया और वापस नहीं कर रहा है।,False,False,"[{'type': 'DOCUMENT', 'start': 17, 'end': 27, 'value': 'लेबर कार्ड', 'slot': 'DOC'}]"
+987,legal_aid,legal_aid_1,2,hi-rom,ek ejent ne mera lebr card le liya aur vaps nheen kr rha hai.,False,True,[]
+988,legal_aid,legal_aid_1,2,bn,একজন এজেন্ট আমার লেবার কার্ড নিয়ে গেছে এবং ফেরত দিচ্ছে না।,False,False,"[{'type': 'DOCUMENT', 'start': 17, 'end': 28, 'value': 'লেবার কার্ড', 'slot': 'DOC'}]"
+989,legal_aid,legal_aid_1,2,bn,স্যার একজন এজেন্ট আমার লেবার কর্ড নয়ে গেছে এবং ফেরত দিচ্ছে না,True,False,[]
+990,legal_aid,legal_aid_1,2,or,ଜଣେ ଏଜେଣ୍ଟ ମୋର ଶ୍ରମିକ କାର୍ଡ ନେଇଗଲେ ଏବଂ ଫେରାଉ ନାହାନ୍ତି।,False,False,"[{'type': 'DOCUMENT', 'start': 15, 'end': 27, 'value': 'ଶ୍ରମିକ କାର୍ଡ', 'slot': 'DOC'}]"
+991,legal_aid,legal_aid_1,2,or,ସାର ଜଣ ଏଜେଣ୍ଟ ମୋର ଶ୍ରମିକ କାର୍ଡ ନେଇଗଲେ ଏବଂ ଫେରାଉ ନାହାନ୍ତି,True,False,[]
+992,legal_aid,legal_aid_1,2,mr,एका एजंटने माझे लेबर कार्ड घेतले आणि परत करत नाही.,False,False,"[{'type': 'DOCUMENT', 'start': 16, 'end': 26, 'value': 'लेबर कार्ड', 'slot': 'DOC'}]"
+993,legal_aid,legal_aid_1,2,mr,एका एजंटने मझे लेबर कार्ड घेतले आणि परत करत नाही,True,False,[]
+994,legal_aid,legal_aid_1,2,ta,ஒரு முகவர் எனது தொழிலாளர் அட்டை ஐ எடுத்துக் கொண்டு திரும்பத் தரவில்லை.,False,False,"[{'type': 'DOCUMENT', 'start': 16, 'end': 31, 'value': 'தொழிலாளர் அட்டை', 'slot': 'DOC'}]"
+995,legal_aid,legal_aid_1,2,ta,ஒரு முகவர் எனது தொழிலாளர் அட்டை ஐ எடுத்துக் கொண்டு திரும்பத் தரவில்லை,True,False,[]
+996,legal_aid,legal_aid_1,2,te,ఒక ఏజెంట్ నా కార్మిక కార్డు ను తీసుకొని తిరిగి ఇవ్వడం లేదు.,False,False,"[{'type': 'DOCUMENT', 'start': 13, 'end': 27, 'value': 'కార్మిక కార్డు', 'slot': 'DOC'}]"
+1067,legal_aid,legal_aid_2,4,en,I was cheated by an agent who took 15000 rupees promising me a job.,False,False,"[{'type': 'MONEY', 'start': 35, 'end': 40, 'value': '15000', 'slot': 'AMOUNT'}]"
+1068,legal_aid,legal_aid_2,4,hi,एक एजेंट ने नौकरी दिलाने का वादा करके मुझसे 15000 रुपये ठग लिए।,False,False,"[{'type': 'MONEY', 'start': 44, 'end': 49, 'value': '15000', 'slot': 'AMOUNT'}]"
+1069,legal_aid,legal_aid_2,4,hi,एक एजेंट ने नौकरी दिलाने का वादा कररके मुझसे 15000 रुपये ठग लिए,True,False,[]
+1070,legal_aid,legal_aid_2,4,bn,একজন এজেন্ট চাকরি দেওয়ার প্রতিশ্রুতি দিয়ে আমার কাছ থেকে 15000 টাকা প্রতারণা করে নিয়েছে।,False,False,"[{'type': 'MONEY', 'start': 58, 'end': 63, 'value': '15000', 'slot': 'AMOUNT'}]"
+1071,legal_aid,legal_aid_2,4,bn-rom,ekjn ejent chakri deoyar prtishruti diye amar kachh theke 15000 taka prtarna kre niyechhe.,False,True,[]
+1072,legal_aid,legal_aid_2,4,or,ଜଣେ ଏଜେଣ୍ଟ ଚାକିରି ଦେବାର ପ୍ରତିଶ୍ରୁତି ଦେଇ ମୋଠାରୁ 15000 ଟଙ୍କା ଠକିନେଲେ।,False,False,"[{'type': 'MONEY', 'start': 47, 'end': 52, 'value': '15000', 'slot': 'AMOUNT'}]"
+1073,legal_aid,legal_aid_2,4,mr,एका एजंटने नोकरी देण्याचे आश्वासन देऊन माझ्याकडून 15000 रुपये फसवून घेतले.,False,False,"[{'type': 'MONEY', 'start': 50, 'end': 55, 'value': '15000', 'slot': 'AMOUNT'}]"
+1074,legal_aid,legal_aid_2,4,mr,साहेब एका एजंटने नोकरी देणण्याचे आश्वासन देऊन माझ्याकडून 15000 रुपये फसवन घेतले,True,False,[]
+1075,legal_aid,legal_aid_2,4,ta,ஒரு முகவர் வேலை தருவதாக உறுதியளித்து என்னிடமிருந்து 15000 ரூபாய் ஏமாற்றி எடுத்தார்.,False,False,"[{'type': 'MONEY', 'start': 52, 'end': 57, 'value': '15000', 'slot': 'AMOUNT'}]"
+1076,legal_aid,legal_aid_2,4,ta-rom,orau maukavara vaaelaai tharauvathaaka urauthaiyalaithathau enanaidamairaunathau 15000 raoopaaya aemaararai edauthathaara.,False,True,[]
+1077,legal_aid,legal_aid_2,4,te,ఒక ఏజెంట్ ఉద్యోగం ఇస్తానని చెప్పి నా నుండి 15000 రూపాయలు మోసం చేసి తీసుకున్నాడు.,False,False,"[{'type': 'MONEY', 'start': 43, 'end': 48, 'value': '15000', 'slot': 'AMOUNT'}]"
+1108,legal_aid,legal_aid_3,2,en,I want to file a police complaint in Chennai against my contractor.,False,False,"[{'type': 'LOCATION', 'start': 37, 'end': 44, 'value': 'Chennai', 'slot': 'PLACE'}]"
+1109,legal_aid,legal_aid_3,2,en,madam I want to file a police complain in Chennai against my contractor.,True,False,[]
+1110,legal_aid,legal_aid_3,2,hi,मैं चेन्नई में अपने ठेकेदार के खिलाफ पुलिस शिकायत दर्ज करना चाहता हूँ।,False,False,"[{'type': 'LOCATION', 'start': 4, 'end': 10, 'value': 'चेन्नई', 'slot': 'PLACE'}]"
+1111,legal_aid,legal_aid_3,2,hi,मैं चेन्नई में अपपने ठेकेदार के खिलाफ पुलिसस शिकायत दर्ज करना चाहत हूँ,True,False,[]
+1112,legal_aid,legal_aid_3,2,hi-rom,main chennee men apne thekedar ke khilaph pulis shikayt drj krna chahta hoon.,False,True,[]
+1113,legal_aid,legal_aid_3,2,bn,আমি চেন্নাই এ আমার ঠিকাদারের বিরুদ্ধে পুলিশে অভিযোগ করতে চাই।,False,False,"[{'type': 'LOCATION', 'start': 4, 'end': 11, 'value': 'চেন্নাই', 'slot': 'PLACE'}]"
+1114,legal_aid,legal_aid_3,2,bn-rom,ami chennai e amar thikadarer biruddhe pulishe obhijog krte chai.,False,True,[]
+1115,legal_aid,legal_aid_3,2,or,ମୁଁ ଚେନ୍ନାଇ ରେ ମୋର ଠିକାଦାର ବିରୁଦ୍ଧରେ ପୋଲିସ୍ ଫରିଆଦ କରିବାକୁ ଚାହେଁ।,False,False,"[{'type': 'LOCATION', 'start': 4, 'end': 11, 'value': 'ଚେନ୍ନାଇ', 'slot': 'PLACE'}]"
+1116,legal_aid,legal_aid_3,2,or,ଆଜ୍ଞା ମୁଁ ଚେନ୍ନାଇ ରେ ମୋର ଠିକାଦାର ବିରୁଦ୍ଧରେ ପୋଲିସ୍ ଫରିଆଦ କରିବାକୁ ଚାହଁ,True,False,[]
+1117,legal_aid,legal_aid_3,2,mr,मला चेन्नई मध्ये माझ्या ठेकेदाराविरुद्ध पोलिस तक्रार दाखल करायची आहे.,False,False,"[{'type': 'LOCATION', 'start': 4, 'end': 10, 'value': 'चेन्नई', 'slot': 'PLACE'}]"
+1118,legal_aid,legal_aid_3,2,ta,நான் சென்னை இல் என் ஒப்பந்ததாரருக்கு எதிராக போலீஸ் புகார் தாக்கல் செய்ய விரும்புகிறேன்.,False,False,"[{'type': 'LOCATION', 'start': 5, 'end': 11, 'value': 'சென்னை', 'slot': 'PLACE'}]"
+1119,legal_aid,legal_aid_3,2,te,నేను చెన్నై లో నా కాంట్రాక్టర్పై పోలీసు ఫిర్యాదు చేయాలనుకుంటున్నాను.,False,False,"[{'type': 'LOCATION', 'start': 5, 'end': 11, 'value': 'చెన్నై', 'slot': 'PLACE'}]"
+1183,legal_aid,legal_aid_4,4,en,I have been waiting for ten days for the labour court case against Metro Infra.,False,False,"[{'type': 'DURATION', 'start': 24, 'end': 32, 'value': 'ten days', 'slot': 'DURATION'}, {'type': 'ORG', 'start': 67, 'end': 78, 'value': 'Metro Infra', 'slot': 'EMPLOYER'}]"
+1184,legal_aid,legal_aid_4,4,hi,मैं मेट्रो इंफ्रा के खिलाफ लेबर कोर्ट के मामले के लिए दस दिन से इंतजार कर रहा हूँ।,False,False,"[{'type': 'ORG', 'start': 4, 'end': 17, 'value': 'मेट्रो इंफ्रा', 'slot': 'EMPLOYER'}, {'type': 'DURATION', 'start': 54, 'end': 60, 'value': 'दस दिन', 'slot': 'DURATION'}]"
+1185,legal_aid,legal_aid_4,4,bn,আমি মেট্রো ইনফ্রা এর বিরুদ্ধে শ্রম আদালতের মামলার জন্য দশ দিন ধরে অপেক্ষা করছি।,False,False,"[{'type': 'ORG', 'start': 4, 'end': 17, 'value': 'মেট্রো ইনফ্রা', 'slot': 'EMPLOYER'}, {'type': 'DURATION', 'start': 55, 'end': 61, 'value': 'দশ দিন', 'slot': 'DURATION'}]"
+1186,legal_aid,legal_aid_4,4,bn,আম মেট্ররো ইনফ্রা এর বিরুদ্ধে শরম আদালতের মামলার জজন্য দশ দিন ধরে অপেকষা করছি,True,False,[]
+1187,legal_aid,legal_aid_4,4,or,ମୁଁ ମେଟ୍ରୋ ଇନଫ୍ରା ବିରୁଦ୍ଧରେ ଶ୍ରମ ନ୍ୟାୟାଲୟ ମାମଲା ପାଇଁ ଦଶ ଦିନ ଧରି ଅପେକ୍ଷା କରୁଛି।,False,False,"[{'type': 'ORG', 'start': 4, 'end': 17, 'value': 'ମେଟ୍ରୋ ଇନଫ୍ରା', 'slot': 'EMPLOYER'}, {'type': 'DURATION', 'start': 53, 'end': 59, 'value': 'ଦଶ ଦିନ', 'slot': 'DURATION'}]"
+1188,legal_aid,legal_aid_4,4,mr,मी मेट्रो इन्फ्रा विरुद्ध कामगार न्यायालयाच्या प्रकरणासाठी दहा दिवस पासून वाट पाहत आहे.,False,False,"[{'type': 'ORG', 'start': 3, 'end': 17, 'value': 'मेट्रो इन्फ्रा', 'slot': 'EMPLOYER'}, {'type': 'DURATION', 'start': 59, 'end': 67, 'value': 'दहा दिवस', 'slot': 'DURATION'}]"
+1189,legal_aid,legal_aid_4,4,ta,நான் மெட்ரோ இன்ஃப்ரா க்கு எதிரான தொழிலாளர் நீதிமன்ற வழக்கிற்காக பத்து நாள் காத்திருக்கிறேன்.,False,False,"[{'type': 'ORG', 'start': 5, 'end': 20, 'value': 'மெட்ரோ இன்ஃப்ரா', 'slot': 'EMPLOYER'}, {'type': 'DURATION', 'start': 64, 'end': 74, 'value': 'பத்து நாள்', 'slot': 'DURATION'}]"
+1190,legal_aid,legal_aid_4,4,ta-rom,naana maedaraoo inahparaa kakau ethairaana thaozhailaalara naeethaimanara vazhakakairakaaka pathathau naala kaathathairaukakairaaena.,False,True,[]
+1191,legal_aid,legal_aid_4,4,te,నేను మెట్రో ఇన్ఫ్రా పై లేబర్ కోర్టు కేసు కోసం పది రోజులు నుండి వేచి ఉన్నాను.,False,False,"[{'type': 'ORG', 'start': 5, 'end': 20, 'value': 'మెట్రో ఇన్\u200cఫ్రా', 'slot': 'EMPLOYER'}, {'type': 'DURATION', 'start': 47, 'end': 57, 'value': 'పది రోజులు', 'slot': 'DURATION'}]"
+1221,govt_schemes,govt_schemes_1,2,en,How do I apply for the One Nation One Ration Card scheme as a migrant worker?,False,False,"[{'type': 'SCHEME', 'start': 23, 'end': 49, 'value': 'One Nation One Ration Card', 'slot': 'SCHEME'}]"
+1222,govt_schemes,govt_schemes_1,2,hi,एक प्रवासी मजदूर के रूप में मैं एक देश एक राशन कार्ड योजना के लिए आवेदन कैसे करूं?,False,False,"[{'type': 'SCHEME', 'start': 32, 'end': 52, 'value': 'एक देश एक राशन कार्ड', 'slot': 'SCHEME'}]"
+1223,govt_schemes,govt_schemes_1,2,bn,একজন পরিযায়ী শ্রমিক হিসেবে আমি কীভাবে এক দেশ এক রেশন কার্ড প্রকল্পের জন্য আবেদন করব?,False,False,"[{'type': 'SCHEME', 'start': 39, 'end': 59, 'value': 'এক দেশ এক রেশন কার্ড', 'slot': 'SCHEME'}]"
+1224,govt_schemes,govt_schemes_1,2,or,ଜଣେ ପ୍ରବାସୀ ଶ୍ରମିକ ଭାବରେ ମୁଁ ଏକ ଦେଶ ଏକ ରାସନ କାର୍ଡ ଯୋଜନା ପାଇଁ କିପରି ଆବେଦନ କରିବି?,False,False,"[{'type': 'SCHEME', 'start': 29, 'end': 49, 'value': 'ଏକ ଦେଶ ଏକ ରାସନ କାର୍ଡ', 'slot': 'SCHEME'}]"
+1225,govt_schemes,govt_schemes_1,2,or,ଜଣେ ପ୍ରବାସୀ ଶ୍ରମିକ ଭବରେ ମୁଁ ଏକ ଦଶ ଏକ ରସନ କାର୍ଡ ଯୋଜନା ପାଇଁ କିପରି ଆବେଦନ କରବବ?,True,False,[]
+1226,govt_schemes,govt_schemes_1,2,mr,स्थलांतरित कामगार म्हणून मी एक देश एक रेशन कार्ड योजनेसाठी अर्ज कसा करू?,False,False,"[{'type': 'SCHEME', 'start': 28, 'end': 48, 'value': 'एक देश एक रेशन कार्ड', 'slot': 'SCHEME'}]"
+1227,govt_schemes,govt_schemes_1,2,mr,साहेब सथलांतरित कामगार म्हणून मी एक देश एक रेशन कार्ड यजननेसाठी अर्ज कसा करू?,True,False,[]
+1228,govt_schemes,govt_schemes_1,2,ta,ஒரு புலம்பெயர் தொழிலாளியாக நான் ஒரே நாடு ஒரே ரேஷன் அட்டை திட்டத்திற்கு எப்படி விண்ணப்பிக்கலாம்?,False,False,"[{'type': 'SCHEME', 'start': 32, 'end': 56, 'value': 'ஒரே நாடு ஒரே ரேஷன் அட்டை', 'slot': 'SCHEME'}]"
+1229,govt_schemes,govt_schemes_1,2,te,వలస కార్మికుడిగా నేను ఒకే దేశం ఒకే రేషన్ కార్డు పథకానికి ఎలా దరఖాస్తు చేయాలి?,False,False,"[{'type': 'SCHEME', 'start': 22, 'end': 47, 'value': 'ఒకే దేశం ఒకే రేషన్ కార్డు', 'slot': 'SCHEME'}]"
+1230,govt_schemes,govt_schemes_1,2,te,అయ్యా వలస కార్మికకుడిగా నేను ఒకే దేశశం ఒకే రేషన్ కారడు పథకానికి ఎలా దరఖాస్తు చేయాలి?,True,False,[]
+1276,govt_schemes,govt_schemes_2,2,en,Can I use my ration card from my home state to get food in Chennai?,False,False,"[{'type': 'LOCATION', 'start': 59, 'end': 66, 'value': 'Chennai', 'slot': 'PLACE'}]"
+1277,govt_schemes,govt_schemes_2,2,en,Can I use my rashan cart from my home state to get food in Chennai?,True,False,[]
+1278,govt_schemes,govt_schemes_2,2,hi,क्या मैं चेन्नई में भोजन पाने के लिए अपने गृह राज्य के राशन कार्ड का उपयोग कर सकता हूँ?,False,False,"[{'type': 'LOCATION', 'start': 9, 'end': 15, 'value': 'चेन्नई', 'slot': 'PLACE'}]"
+1279,govt_schemes,govt_schemes_2,2,bn,আমি কি চেন্নাই এ খাবার পেতে আমার নিজ রাজ্যের রেশন কার্ড ব্যবহার করতে পারি?,False,False,"[{'type': 'LOCATION', 'start': 7, 'end': 14, 'value': 'চেন্নাই', 'slot': 'PLACE'}]"
+1280,govt_schemes,govt_schemes_2,2,bn,আমি কি চেন্নাই এ খাবার পেততে আমার নিজ রাজ্যের রেশন কারর্ড বব্যবহার কররতে পারি?,True,False,[]
+1281,govt_schemes,govt_schemes_2,2,bn-rom,ami ki chennai e khabar pete amar nij rajjer reshn card bjbhar krte pari?,False,True,[]
+1282,govt_schemes,govt_schemes_2,2,or,ମୁଁ ଚେନ୍ନାଇ ରେ ଖାଦ୍ୟ ପାଇବାକୁ ମୋର ମୂଳ ରାଜ୍ୟର ରାସନ କାର୍ଡ ବ୍ୟବହାର କରିପାରିବି କି?,False,False,"[{'type': 'LOCATION', 'start': 4, 'end': 11, 'value': 'ଚେନ୍ନାଇ', 'slot': 'PLACE'}]"
+1283,govt_schemes,govt_schemes_2,2,mr,मी चेन्नई मध्ये अन्न मिळवण्यासाठी माझ्या मूळ राज्याचे रेशन कार्ड वापरू शकतो का?,False,False,"[{'type': 'LOCATION', 'start': 3, 'end': 9, 'value': 'चेन्नई', 'slot': 'PLACE'}]"
+1284,govt_schemes,govt_schemes_2,2,ta,நான் சென்னை இல் உணவு பெற எனது சொந்த மாநிலத்தின் ரேஷன் அட்டையை பயன்படுத்தலாமா?,False,False,"[{'type': 'LOCATION', 'start': 5, 'end': 11, 'value': 'சென்னை', 'slot': 'PLACE'}]"
+1285,govt_schemes,govt_schemes_2,2,te,నేను చెన్నై లో ఆహారం పొందడానికి నా స్వరాష్ట్రం రేషన్ కార్డును ఉపయోగించవచ్చా?,False,False,"[{'type': 'LOCATION', 'start': 5, 'end': 11, 'value': 'చెన్నై', 'slot': 'PLACE'}]"
+1286,govt_schemes,govt_schemes_2,2,te,అయ్యా నేను చెన్నై లో ఆహారం పొందడానిక నా స్వరాష్ట్రం రేషనన్ కర్డన ఉపయోగించవచ్చ?,True,False,[]
+1344,govt_schemes,govt_schemes_3,3,en,I lost my bank passbook and need to know how to get a new one.,False,False,"[{'type': 'DOCUMENT', 'start': 10, 'end': 23, 'value': 'bank passbook', 'slot': 'DOC'}]"
+1345,govt_schemes,govt_schemes_3,3,hi,मेरा बैंक पासबुक खो गया है और मुझे नया कैसे बनाना है यह जानना है।,False,False,"[{'type': 'DOCUMENT', 'start': 5, 'end': 16, 'value': 'बैंक पासबुक', 'slot': 'DOC'}]"
+1346,govt_schemes,govt_schemes_3,3,hi,मेरा बैंक पसबुक खो गया है औऔर मुझे नया कैसे बनाना हहै यह जानना ह,True,False,[]
+1347,govt_schemes,govt_schemes_3,3,bn,আমার ব্যাঙ্ক পাসবই হারিয়ে গেছে এবং নতুনটি কীভাবে পাব তা জানা প্রয়োজন।,False,False,"[{'type': 'DOCUMENT', 'start': 5, 'end': 18, 'value': 'ব্যাঙ্ক পাসবই', 'slot': 'DOC'}]"
+1348,govt_schemes,govt_schemes_3,3,or,ମୋର ବ୍ୟାଙ୍କ ପାସବୁକ ହଜିଗଲା ଏବଂ ମୁଁ ନୂଆ ପାଇବାର ଉପାୟ ଜାଣିବାକୁ ଚାହେଁ।,False,False,"[{'type': 'DOCUMENT', 'start': 4, 'end': 18, 'value': 'ବ୍ୟାଙ୍କ ପାସବୁକ', 'slot': 'DOC'}]"
+1349,govt_schemes,govt_schemes_3,3,mr,माझे बँक पासबुक हरवले आहे आणि नवीन कसे मिळवायचे हे मला जाणून घ्यायचे आहे.,False,False,"[{'type': 'DOCUMENT', 'start': 5, 'end': 15, 'value': 'बँक पासबुक', 'slot': 'DOC'}]"
+1350,govt_schemes,govt_schemes_3,3,ta,"எனது வங்கி பாஸ்புக் தொலைந்துவிட்டது, புதியதை எப்படி பெறுவது என்று தெரிந்துகொள்ள வேண்டும்.",False,False,"[{'type': 'DOCUMENT', 'start': 5, 'end': 19, 'value': 'வங்கி பாஸ்புக்', 'slot': 'DOC'}]"
+1351,govt_schemes,govt_schemes_3,3,te,"నా బ్యాంక్ పాస్బుక్ పోయింది, కొత్తది ఎలా పొందాలో తెలుసుకోవాలి.",False,False,"[{'type': 'DOCUMENT', 'start': 3, 'end': 20, 'value': 'బ్యాంక్ పాస్\u200cబుక్', 'slot': 'DOC'}]"
+1401,govt_schemes,govt_schemes_4,3,en,I want to know if I am eligible for a pension of 2500 rupees per month.,False,False,"[{'type': 'MONEY', 'start': 49, 'end': 53, 'value': '2500', 'slot': 'AMOUNT'}]"
+1402,govt_schemes,govt_schemes_4,3,hi,मुझे जानना है कि क्या मैं प्रति माह 2500 रुपये की पेंशन के लिए योग्य हूं।,False,False,"[{'type': 'MONEY', 'start': 36, 'end': 40, 'value': '2500', 'slot': 'AMOUNT'}]"
+1403,govt_schemes,govt_schemes_4,3,bn,আমি জানতে চাই আমি মাসে 2500 টাকা পেনশনের জন্য যোগ্য কিনা।,False,False,"[{'type': 'MONEY', 'start': 23, 'end': 27, 'value': '2500', 'slot': 'AMOUNT'}]"
+1404,govt_schemes,govt_schemes_4,3,or,ମୁଁ ଜାଣିବାକୁ ଚାହେଁ ଯେ ମୁଁ ମାସିକ 2500 ଟଙ୍କା ପେନସନ ପାଇଁ ଯୋଗ୍ୟ କି ନାହିଁ।,False,False,"[{'type': 'MONEY', 'start': 32, 'end': 36, 'value': '2500', 'slot': 'AMOUNT'}]"
+1405,govt_schemes,govt_schemes_4,3,mr,मला हे जाणून घ्यायचे आहे की मी दरमहा 2500 रुपये पेन्शनसाठी पात्र आहे का.,False,False,"[{'type': 'MONEY', 'start': 37, 'end': 41, 'value': '2500', 'slot': 'AMOUNT'}]"
+1406,govt_schemes,govt_schemes_4,3,mr,साहेब मला हे जाणून घ्ययचे आह की ममी दरमहा 2500 रुपये पेन्शनसाठी पात्र आहे का,True,False,[]
+1407,govt_schemes,govt_schemes_4,3,ta,மாதம் 2500 ரூபாய் ஓய்வூதியத்திற்கு நான் தகுதியானவரா என்று அறிய விரும்புகிறேன்.,False,False,"[{'type': 'MONEY', 'start': 6, 'end': 10, 'value': '2500', 'slot': 'AMOUNT'}]"
+1408,govt_schemes,govt_schemes_4,3,te,నెలకు 2500 రూపాయల పెన్షన్కు నేను అర్హుడనా అని తెలుసుకోవాలి.,False,False,"[{'type': 'MONEY', 'start': 6, 'end': 10, 'value': '2500', 'slot': 'AMOUNT'}]"
+1440,transport,transport_1,1,en,I need a cheap way to travel from here to Delhi for the festival.,False,False,"[{'type': 'LOCATION', 'start': 42, 'end': 47, 'value': 'Delhi', 'slot': 'PLACE'}]"
+1441,transport,transport_1,1,hi,मुझे त्योहार के लिए यहां से दिल्ली तक जाने का सस्ता तरीका चाहिए।,False,False,"[{'type': 'LOCATION', 'start': 28, 'end': 34, 'value': 'दिल्ली', 'slot': 'PLACE'}]"
+1442,transport,transport_1,1,bn,উৎসবের জন্য আমার এখান থেকে দিল্লি যাওয়ার সস্তা উপায় দরকার।,False,False,"[{'type': 'LOCATION', 'start': 27, 'end': 33, 'value': 'দিল্লি', 'slot': 'PLACE'}]"
+1443,transport,transport_1,1,or,ମୋତେ ପର୍ବ ପାଇଁ ଏଠାରୁ ଦିଲ୍ଲୀ ଯିବାର ସୁଲଭ ଉପାୟ ଆବଶ୍ୟକ।,False,False,"[{'type': 'LOCATION', 'start': 21, 'end': 27, 'value': 'ଦିଲ୍ଲୀ', 'slot': 'PLACE'}]"
+1444,transport,transport_1,1,mr,मला सणासाठी येथून दिल्ली ला जाण्याचा स्वस्त मार्ग हवा आहे.,False,False,"[{'type': 'LOCATION', 'start': 18, 'end': 24, 'value': 'दिल्ली', 'slot': 'PLACE'}]"
+1445,transport,transport_1,1,ta,விழாவிற்கு இங்கிருந்து டெல்லி க்கு செல்ல மலிவான வழி தேவை.,False,False,"[{'type': 'LOCATION', 'start': 23, 'end': 29, 'value': 'டெல்லி', 'slot': 'PLACE'}]"
+1446,transport,transport_1,1,te,పండుగకు ఇక్కడి నుండి ఢిల్లీ కి చౌక ప్రయాణ మార్గం కావాలి.,False,False,"[{'type': 'LOCATION', 'start': 21, 'end': 27, 'value': 'ఢిల్లీ', 'slot': 'PLACE'}]"
+1447,transport,transport_1,1,te,పండుగక ఇకకడి నుండి ఢిల్ల కి చౌక ప్రయాణ మార్గం కావాలి,True,False,[]
+1499,transport,transport_2,1,en,I want to book a train ticket to go home for Holi.,False,False,"[{'type': 'DATE', 'start': 45, 'end': 49, 'value': 'Holi', 'slot': 'DATE'}]"
+1500,transport,transport_2,1,hi,मैं होली के लिए घर जाने की ट्रेन टिकट बुक करना चाहता हूं।,False,False,"[{'type': 'DATE', 'start': 4, 'end': 8, 'value': 'होली', 'slot': 'DATE'}]"
+1501,transport,transport_2,1,bn,আমি হোলি এর জন্য বাড়ি যাওয়ার ট্রেনের টিকিট বুক করতে চাই।,False,False,"[{'type': 'DATE', 'start': 4, 'end': 8, 'value': 'হোলি', 'slot': 'DATE'}]"
+1502,transport,transport_2,1,or,ମୁଁ ହୋଲି ପାଇଁ ଘରକୁ ଯିବାର ଟ୍ରେନ ଟିକେଟ ବୁକ କରିବାକୁ ଚାହେଁ।,False,False,"[{'type': 'DATE', 'start': 4, 'end': 8, 'value': 'ହୋଲି', 'slot': 'DATE'}]"
+1503,transport,transport_2,1,mr,मला होळी साठी घरी जाण्याचे ट्रेनचे तिकीट बुक करायचे आहे.,False,False,"[{'type': 'DATE', 'start': 4, 'end': 8, 'value': 'होळी', 'slot': 'DATE'}]"
+1504,transport,transport_2,1,mr,मला होळी साठी घरी जाण्याच टरेनचे तिकीट बुक करायचे आहे,True,False,[]
+1505,transport,transport_2,1,ta,நான் ஹோலி க்கு வீட்டிற்கு செல்ல ரெயில் டிக்கெட் பதிவு செய்ய விரும்புகிறேன்.,False,False,"[{'type': 'DATE', 'start': 5, 'end': 9, 'value': 'ஹோலி', 'slot': 'DATE'}]"
+1506,transport,transport_2,1,ta-rom,naana haoolai kakau vaeedadairakau saelala raeyaila daikakaeda pathaivau saeyaya vairaumapaukairaaena.,False,True,[]
+1507,transport,transport_2,1,te,నేను హోళీ కి ఇంటికి వెళ్లడానికి రైలు టికెట్ బుక్ చేయాలనుకుంటున్నాను.,False,False,"[{'type': 'DATE', 'start': 5, 'end': 9, 'value': 'హోళీ', 'slot': 'DATE'}]"
+1508,transport,transport_2,1,te,నేను హోళీ కి ఇంటటకి వెళ్లడనికి రైలు టికట్ బుక్ చేయాలనుకుంటున్నాను,True,False,[]
+1556,transport,transport_3,1,en,The bus fare has increased to 12000 rupees which I cannot afford every week.,False,False,"[{'type': 'MONEY', 'start': 30, 'end': 35, 'value': '12000', 'slot': 'AMOUNT'}]"
+1557,transport,transport_3,1,hi,बस का किराया 12000 रुपये तक बढ़ गया है जो मैं हर हफ्ते नहीं दे सकता।,False,False,"[{'type': 'MONEY', 'start': 13, 'end': 18, 'value': '12000', 'slot': 'AMOUNT'}]"
+1558,transport,transport_3,1,hi-rom,bs ka kiraya 12000 rupye tk bdh gya hai jo main hr hphte nheen de skta.,False,True,[]
+1559,transport,transport_3,1,bn,বাসের ভাড়া 12000 টাকা বেড়ে গেছে যা আমি প্রতি সপ্তাহে দিতে পারি না।,False,False,"[{'type': 'MONEY', 'start': 12, 'end': 17, 'value': '12000', 'slot': 'AMOUNT'}]"
+1560,transport,transport_3,1,bn-rom,baser bhara 12000 taka bere gechhe ja ami prti sptahe dite pari na.,False,True,[]
+1561,transport,transport_3,1,or,ବସ ଭଡ଼ା 12000 ଟଙ୍କାକୁ ବୃଦ୍ଧି ପାଇଛି ଯାହା ମୁଁ ପ୍ରତି ସପ୍ତାହ ଦେଇ ପାରିବି ନାହିଁ।,False,False,"[{'type': 'MONEY', 'start': 8, 'end': 13, 'value': '12000', 'slot': 'AMOUNT'}]"
+1562,transport,transport_3,1,mr,बसचे भाडे 12000 रुपयांपर्यंत वाढले आहे जे मला दर आठवड्याला परवडत नाही.,False,False,"[{'type': 'MONEY', 'start': 10, 'end': 15, 'value': '12000', 'slot': 'AMOUNT'}]"
+1563,transport,transport_3,1,mr,बसचे भाडे 12000 रुपयांपर्यंत वाढले आहे जे मला दर आठवड्याला परवडत नाही,True,False,[]
+1564,transport,transport_3,1,ta,"பேருந்து கட்டணம் 12000 ரூபாயாக உயர்ந்துவிட்டது, இதை வாரந்தோறும் என்னால் தர முடியாது.",False,False,"[{'type': 'MONEY', 'start': 17, 'end': 22, 'value': '12000', 'slot': 'AMOUNT'}]"
+1565,transport,transport_3,1,te,"బస్సు చార్జీ 12000 రూపాయలకు పెరిగింది, ఇది నేను ప్రతి వారం భరించలేను.",False,False,"[{'type': 'MONEY', 'start': 13, 'end': 18, 'value': '12000', 'slot': 'AMOUNT'}]"
+1566,transport,transport_3,1,te,"బససు చార్జీ 12000 రూపాయలకు పెరగింది, ఇది నేను ప్రతి వారం భరించలేను",True,False,[]
+1604,transport,transport_4,0,en,My luggage was lost on the bus from Mumbai and I have been waiting for three months.,False,False,"[{'type': 'LOCATION', 'start': 36, 'end': 42, 'value': 'Mumbai', 'slot': 'PLACE'}, {'type': 'DURATION', 'start': 71, 'end': 83, 'value': 'three months', 'slot': 'DURATION'}]"
+1605,transport,transport_4,0,hi,मेरा सामान मुंबई से आने वाली बस में खो गया और मैं तीन महीने से इंतजार कर रहा हूं।,False,False,"[{'type': 'LOCATION', 'start': 11, 'end': 16, 'value': 'मुंबई', 'slot': 'PLACE'}, {'type': 'DURATION', 'start': 50, 'end': 59, 'value': 'तीन महीने', 'slot': 'DURATION'}]"
+1606,transport,transport_4,0,hi,मेरा सामान मुंबई से आने वाली बस में खो गया और ममैं तीन महीने से इंतजार कर रहा हूं,True,False,[]
+1607,transport,transport_4,0,hi-rom,mera saman munbee se aane valee bs men kho gya aur main teen mheene se intjar kr rha hoon.,False,True,[]
+1608,transport,transport_4,0,bn,মুম্বাই থেকে আসা বাসে আমার মালপত্র হারিয়ে গেছে এবং আমি তিন মাস ধরে অপেক্ষা করছি।,False,False,"[{'type': 'LOCATION', 'start': 0, 'end': 7, 'value': 'মুম্বাই', 'slot': 'PLACE'}, {'type': 'DURATION', 'start': 56, 'end': 63, 'value': 'তিন মাস', 'slot': 'DURATION'}]"
+1609,transport,transport_4,0,bn-rom,mumbai theke asa base amar malptr hariye gechhe ebng ami tin mas dhre opeksha krchhi.,False,True,[]
+1610,transport,transport_4,0,or,ମୁମ୍ବାଇ ରୁ ଆସୁଥିବା ବସରେ ମୋର ସାମାନ ହଜିଗଲା ଏବଂ ମୁଁ ତିନି ମାସ ଧରି ଅପେକ୍ଷା କରୁଛି।,False,False,"[{'type': 'LOCATION', 'start': 0, 'end': 7, 'value': 'ମୁମ୍ବାଇ', 'slot': 'PLACE'}, {'type': 'DURATION', 'start': 49, 'end': 57, 'value': 'ତିନି ମାସ', 'slot': 'DURATION'}]"
+1611,transport,transport_4,0,or,ମୁମ୍ବଇ ରୁ ଆସୁଥିବା ବସରେ ମମୋର ସାମାନ ହଜିଗଲା ଏବଂ ମୁଁ ତିନି ମାସ ଧରି ଅପେକ୍ଷା କରୁଛି,True,False,[]
+1612,transport,transport_4,0,mr,मुंबई वरून येणाऱ्या बसमध्ये माझे सामान हरवले आणि मी तीन महिने पासून वाट पाहत आहे.,False,False,"[{'type': 'LOCATION', 'start': 0, 'end': 5, 'value': 'मुंबई', 'slot': 'PLACE'}, {'type': 'DURATION', 'start': 52, 'end': 61, 'value': 'तीन महिने', 'slot': 'DURATION'}]"
+1613,transport,transport_4,0,mr,नमस्कार मुंबई वरून येणाऱ्या बसमध्ये मझे सामान हरवले आणि मी तीन महिने पसून वाट पाहत आहे,True,False,[]
+1614,transport,transport_4,0,ta,"மும்பை இலிருந்து வந்த பேருந்தில் என் பொருட்கள் தொலைந்துவிட்டன, மூன்று மாதம் காத்திருக்கிறேன்.",False,False,"[{'type': 'LOCATION', 'start': 0, 'end': 6, 'value': 'மும்பை', 'slot': 'PLACE'}, {'type': 'DURATION', 'start': 63, 'end': 75, 'value': 'மூன்று மாதம்', 'slot': 'DURATION'}]"
+1615,transport,transport_4,0,te,"ముంబై నుండి వచ్చిన బస్సులో నా సామాను పోయింది, నేను మూడు నెలలు నుండి వేచి ఉన్నాను.",False,False,"[{'type': 'LOCATION', 'start': 0, 'end': 5, 'value': 'ముంబై', 'slot': 'PLACE'}, {'type': 'DURATION', 'start': 51, 'end': 61, 'value': 'మూడు నెలలు', 'slot': 'DURATION'}]"
+1616,transport,transport_4,0,te,"నమస్కారం ముంబై ననుండి వచచ్చిన బససులో నా సామాను పయింది, నేను మూడు నెలలు నుండి వేచి ఉన్నాను",True,False,[]
+1695,workplace_safety,workplace_safety_1,2,en,Star Textiles does not provide safety helmets or gloves at the construction site.,False,False,"[{'type': 'ORG', 'start': 0, 'end': 13, 'value': 'Star Textiles', 'slot': 'EMPLOYER'}]"
+1696,workplace_safety,workplace_safety_1,2,hi,स्टार टेक्सटाइल्स निर्माण स्थल पर सुरक्षा हेलमेट या दस्ताने नहीं देता है।,False,False,"[{'type': 'ORG', 'start': 0, 'end': 17, 'value': 'स्टार टेक्सटाइल्स', 'slot': 'EMPLOYER'}]"
+1697,workplace_safety,workplace_safety_1,2,bn,স্টার টেক্সটাইলস নির্মাণ স্থলে সুরক্ষা হেলমেট বা গ্লাভস দেয় না।,False,False,"[{'type': 'ORG', 'start': 0, 'end': 16, 'value': 'স্টার টেক্সটাইলস', 'slot': 'EMPLOYER'}]"
+1698,workplace_safety,workplace_safety_1,2,or,ଷ୍ଟାର ଟେକ୍ସଟାଇଲ୍ସ ନିର୍ମାଣ ସ୍ଥଳରେ ସୁରକ୍ଷା ହେଲମେଟ୍ କିମ୍ବା ଗ୍ଲୋଭସ୍ ଦିଅନ୍ତି ନାହିଁ।,False,False,"[{'type': 'ORG', 'start': 0, 'end': 17, 'value': 'ଷ୍ଟାର ଟେକ୍ସଟାଇଲ୍ସ', 'slot': 'EMPLOYER'}]"
+1699,workplace_safety,workplace_safety_1,2,mr,स्टार टेक्सटाइल्स बांधकाम स्थळावर सुरक्षा हेल्मेट किंवा हातमोजे देत नाही.,False,False,"[{'type': 'ORG', 'start': 0, 'end': 17, 'value': 'स्टार टेक्सटाइल्स', 'slot': 'EMPLOYER'}]"
+1700,workplace_safety,workplace_safety_1,2,ta,ஸ்டார் டெக்ஸ்டைல்ஸ் கட்டுமான தளத்தில் பாதுகாப்பு தலைக்கவசம் அல்லது கையுறைகள் தரவில்லை.,False,False,"[{'type': 'ORG', 'start': 0, 'end': 19, 'value': 'ஸ்டார் டெக்ஸ்டைல்ஸ்', 'slot': 'EMPLOYER'}]"
+1701,workplace_safety,workplace_safety_1,2,ta,ஸ்டார் டடெக்ஸ்டைல்ஸ் கட்டுமான தளத்தில் பதுகாப்பு தலைக்கவசமம் அல்லது கையுறைகள் தரரவில்ல,True,False,[]
+1702,workplace_safety,workplace_safety_1,2,ta-rom,sadaara daekasadaailasa kadadaumaana thalathathaila paathaukaapapau thalaaikakavasama alalathau kaaiyauraaikala tharavailalaai.,False,True,[]
+1703,workplace_safety,workplace_safety_1,2,te,స్టార్ టెక్స్టైల్స్ నిర్మాణ స్థలంలో భద్రతా హెల్మెట్లు లేదా గ్లోవ్లు ఇవ్వడం లేదు.,False,False,"[{'type': 'ORG', 'start': 0, 'end': 20, 'value': 'స్టార్ టెక్స్\u200cటైల్స్', 'slot': 'EMPLOYER'}]"
+1704,workplace_safety,workplace_safety_1,2,te,అయ్యా స్టార్ టెక్స్టైలసస్ నిర్మాణ స్థలంలో భద్రతా హెల్మెట్లు లేదా గలోవ్లు ఇవవడం లదు,True,False,[]
+1735,workplace_safety,workplace_safety_2,0,en,I was injured as a mason while working at the site in Mumbai.,False,False,"[{'type': 'OCCUPATION', 'start': 19, 'end': 24, 'value': 'mason', 'slot': 'TRADE'}, {'type': 'LOCATION', 'start': 54, 'end': 60, 'value': 'Mumbai', 'slot': 'PLACE'}]"
+1737,workplace_safety,workplace_safety_2,0,hi,मैं मुंबई में साइट पर काम करते हुए राजमिस्त्री के रूप में घायल हो गया।,False,False,"[{'type': 'LOCATION', 'start': 4, 'end': 9, 'value': 'मुंबई', 'slot': 'PLACE'}, {'type': 'OCCUPATION', 'start': 35, 'end': 46, 'value': 'राजमिस्त्री', 'slot': 'TRADE'}]"
+1738,workplace_safety,workplace_safety_2,0,hi,मं मुंबई में साइट पर काम करते हुएए राजमिस्त्री के रूप में घायल हो गया,True,False,[]
+1739,workplace_safety,workplace_safety_2,0,hi-rom,main munbee men sait pr kam krte hue rajmistraee ke roop men ghayl ho gya.,False,True,[]
+1740,workplace_safety,workplace_safety_2,0,bn,আমি মুম্বাই এর সাইটে রাজমিস্ত্রি হিসেবে কাজ করার সময় আঘাত পেয়েছি।,False,False,"[{'type': 'LOCATION', 'start': 4, 'end': 11, 'value': 'মুম্বাই', 'slot': 'PLACE'}, {'type': 'OCCUPATION', 'start': 21, 'end': 32, 'value': 'রাজমিস্ত্রি', 'slot': 'TRADE'}]"
+1741,workplace_safety,workplace_safety_2,0,or,ମୁଁ ମୁମ୍ବାଇ ର ସାଇଟରେ ରାଜମିସ୍ତ୍ରୀ ଭାବରେ କାମ କରୁଥିବାବେଳେ ଆଘାତ ପାଇଲି।,False,False,"[{'type': 'LOCATION', 'start': 4, 'end': 11, 'value': 'ମୁମ୍ବାଇ', 'slot': 'PLACE'}, {'type': 'OCCUPATION', 'start': 21, 'end': 32, 'value': 'ରାଜମିସ୍ତ୍ରୀ', 'slot': 'TRADE'}]"
+1742,workplace_safety,workplace_safety_2,0,mr,मी मुंबई येथील साइटवर गवंडी म्हणून काम करताना जखमी झालो.,False,False,"[{'type': 'LOCATION', 'start': 3, 'end': 8, 'value': 'मुंबई', 'slot': 'PLACE'}, {'type': 'OCCUPATION', 'start': 22, 'end': 27, 'value': 'गवंडी', 'slot': 'TRADE'}]"
+1743,workplace_safety,workplace_safety_2,0,ta,நான் மும்பை இல் உள்ள தளத்தில் கொத்தனார் ஆக வேலை செய்யும்போது காயமடைந்தேன்.,False,False,"[{'type': 'LOCATION', 'start': 5, 'end': 11, 'value': 'மும்பை', 'slot': 'PLACE'}, {'type': 'OCCUPATION', 'start': 30, 'end': 39, 'value': 'கொத்தனார்', 'slot': 'TRADE'}]"
+1744,workplace_safety,workplace_safety_2,0,ta,நான் மும்பை இல் உள்ளள தளத்தில் கொத்தனனார் ஆக வேலல செய்யுமம்போது காயமடைநதேன்,True,False,[]
+1745,workplace_safety,workplace_safety_2,0,ta-rom,naana maumapaai ila ulala thalathathaila kaothathanaara aaka velai saeyayaumapaoothau kaayamadaainathaaena.,False,True,[]
+1746,workplace_safety,workplace_safety_2,0,te,నేను ముంబై లోని సైట్లో తాపీ మేస్త్రీ గా పని చేస్తున్నప్పుడు గాయపడ్డాను.,False,False,"[{'type': 'LOCATION', 'start': 5, 'end': 10, 'value': 'ముంబై', 'slot': 'PLACE'}, {'type': 'OCCUPATION', 'start': 24, 'end': 37, 'value': 'తాపీ మేస్త్రీ', 'slot': 'TRADE'}]"
+1807,workplace_safety,workplace_safety_3,1,en,I have been working for two weeks without a single day off.,False,False,"[{'type': 'DURATION', 'start': 24, 'end': 33, 'value': 'two weeks', 'slot': 'DURATION'}]"
+1808,workplace_safety,workplace_safety_3,1,hi,मैं दो हफ्ते से एक भी दिन की छुट्टी के बिना काम कर रहा हूं।,False,False,"[{'type': 'DURATION', 'start': 4, 'end': 12, 'value': 'दो हफ्ते', 'slot': 'DURATION'}]"
+1809,workplace_safety,workplace_safety_3,1,hi-rom,main do hphte se ek bhee din kee chhuttee ke bina kaam kr rha hoon.,False,True,[]
+1810,workplace_safety,workplace_safety_3,1,bn,আমি দুই সপ্তাহ ধরে একদিনও ছুটি না নিয়ে কাজ করছি।,False,False,"[{'type': 'DURATION', 'start': 4, 'end': 14, 'value': 'দুই সপ্তাহ', 'slot': 'DURATION'}]"
+1811,workplace_safety,workplace_safety_3,1,bn-rom,ami dui sptah dhre ekdino chhuti na niye kaaj krchhi.,False,True,[]
+1812,workplace_safety,workplace_safety_3,1,or,ମୁଁ ଦୁଇ ସପ୍ତାହ ଧରି ଗୋଟିଏ ଦିନ ଛୁଟି ବିନା କାମ କରୁଛି।,False,False,"[{'type': 'DURATION', 'start': 4, 'end': 14, 'value': 'ଦୁଇ ସପ୍ତାହ', 'slot': 'DURATION'}]"
+1813,workplace_safety,workplace_safety_3,1,mr,मी दोन आठवडे पासून एकही दिवस सुट्टी न घेता काम करत आहे.,False,False,"[{'type': 'DURATION', 'start': 3, 'end': 12, 'value': 'दोन आठवडे', 'slot': 'DURATION'}]"
+1814,workplace_safety,workplace_safety_3,1,ta,நான் இரண்டு வாரம் ஒரு நாள் கூட ஓய்வு இல்லாமல் வேலை செய்கிறேன்.,False,False,"[{'type': 'DURATION', 'start': 5, 'end': 17, 'value': 'இரண்டு வாரம்', 'slot': 'DURATION'}]"
+1815,workplace_safety,workplace_safety_3,1,te,నేను రెండు వారాలు ఒక్క రోజు కూడా విరామం లేకుండా పని చేస్తున్నాను.,False,False,"[{'type': 'DURATION', 'start': 5, 'end': 17, 'value': 'రెండు వారాలు', 'slot': 'DURATION'}]"
+1878,workplace_safety,workplace_safety_4,2,en,I want to claim 800 rupees as compensation for my accident at work.,False,False,"[{'type': 'MONEY', 'start': 16, 'end': 19, 'value': '800', 'slot': 'AMOUNT'}]"
+1879,workplace_safety,workplace_safety_4,2,en,namaste I want to claim 800 rupees as compensation for my accident at work.,True,False,[]
+1880,workplace_safety,workplace_safety_4,2,hi,मैं काम पर हुई मेरी दुर्घटना के लिए 800 रुपये का मुआवजा चाहता हूं।,False,False,"[{'type': 'MONEY', 'start': 36, 'end': 39, 'value': '800', 'slot': 'AMOUNT'}]"
+1881,workplace_safety,workplace_safety_4,2,hi-rom,main kaam pr huee meree durghtna ke lie 800 rupye ka muaavja chahta hoon.,False,True,[]
+1882,workplace_safety,workplace_safety_4,2,bn,আমি কাজে দুর্ঘটনার জন্য 800 টাকা ক্ষতিপূরণ দাবি করতে চাই।,False,False,"[{'type': 'MONEY', 'start': 24, 'end': 27, 'value': '800', 'slot': 'AMOUNT'}]"
+1883,workplace_safety,workplace_safety_4,2,or,ମୁଁ କାମରେ ହୋଇଥିବା ମୋର ଦୁର୍ଘଟଣା ପାଇଁ 800 ଟଙ୍କା କ୍ଷତିପୂରଣ ଦାବି କରିବାକୁ ଚାହେଁ।,False,False,"[{'type': 'MONEY', 'start': 36, 'end': 39, 'value': '800', 'slot': 'AMOUNT'}]"
+1884,workplace_safety,workplace_safety_4,2,or,ମଁ କମରେ ହୋଇଥିବା ମୋର ଦୁର୍ଘଟଣା ପାଇଁ 800 ଟଙ୍କା କ୍ଷତିପୂରଣ ଦବି କରିବାକୁ ଚାହେଁ,True,False,[]
+1885,workplace_safety,workplace_safety_4,2,mr,मला कामावर झालेल्या अपघातासाठी 800 रुपये भरपाई मागायची आहे.,False,False,"[{'type': 'MONEY', 'start': 31, 'end': 34, 'value': '800', 'slot': 'AMOUNT'}]"
+1886,workplace_safety,workplace_safety_4,2,ta,வேலையில் ஏற்பட்ட எனது விபத்துக்கு 800 ரூபாய் இழப்பீடு கோர விரும்புகிறேன்.,False,False,"[{'type': 'MONEY', 'start': 34, 'end': 37, 'value': '800', 'slot': 'AMOUNT'}]"
+1887,workplace_safety,workplace_safety_4,2,ta,வணக்கம் வேலையில் ஏற்பட்ட எனது விபத்துக்கு 800 ரூபபாய் இழப்பீடு கோர விரும்புகிறேன்,True,False,[]
+1888,workplace_safety,workplace_safety_4,2,te,పనిలో జరిగిన నా ప్రమాదానికి 800 రూపాయల నష్టపరిహారం క్లెయిమ్ చేయాలనుకుంటున్నాను.,False,False,"[{'type': 'MONEY', 'start': 28, 'end': 31, 'value': '800', 'slot': 'AMOUNT'}]"

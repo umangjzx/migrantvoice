@@ -1,0 +1,5 @@
+model_split,accuracy,macro_precision,macro_recall,macro_f1
+english_pivot_dev,1.0,1.0,1.0,1.0
+english_pivot_test,1.0,1.0,1.0,1.0
+multilingual_native_dev,0.9814,0.9817,0.982,0.9814
+multilingual_native_test,0.981,0.981,0.9814,0.9809

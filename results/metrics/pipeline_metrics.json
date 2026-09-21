@@ -1,0 +1,8 @@
+{
+  "n_rows": 175,
+  "lid_accuracy_on_sample": 1.0,
+  "end_to_end_accuracy_translate_route (predicted LID)": 1.0,
+  "end_to_end_accuracy_translate_route (oracle LID)": 1.0,
+  "accuracy_native_route (no MT)": 1.0,
+  "error_attributable_to_LID": 0.0
+}
