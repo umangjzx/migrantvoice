@@ -1,0 +1,23 @@
+{
+  "supervised_provided_split": {
+    "native_all_langs": 0.9810725552050473,
+    "english_pivot": 1.0
+  },
+  "supervised_unseen_templates": {
+    "native_all_langs": 0.1682165877145298,
+    "english_pivot": 0.18170426065162906,
+    "language_id_ml": 1.0,
+    "chance": 0.125
+  },
+  "zero_shot": {
+    "model": "intfloat/multilingual-e5-small",
+    "accuracy_all_rows": 0.6654507556018759,
+    "accuracy_test_split": 0.6309148264984227,
+    "accuracy_supported_languages": 0.722576900754498,
+    "accuracy_romanised": 0.16326530612244897,
+    "calibrated_margin_threshold": 0.006811201572418213,
+    "target_accuracy": 0.85,
+    "test_coverage_routed": 0.6056782334384858,
+    "test_accuracy_when_routed": 0.828125
+  }
+}

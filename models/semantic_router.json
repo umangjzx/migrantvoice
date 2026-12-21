@@ -1,0 +1,6 @@
+{
+  "model": "intfloat/multilingual-e5-small",
+  "margin_threshold": 0.006811201572418213,
+  "calibrated_on": "train+dev rows, supported languages",
+  "target_accuracy": 0.85
+}

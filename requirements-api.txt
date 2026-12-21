@@ -1,0 +1,11 @@
+fastapi>=0.110
+uvicorn>=0.29
+pydantic>=2
+numpy
+pandas
+scikit-learn
+joblib
+regex
+# zero-shot encoder (installed separately for a CPU-only torch):
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+#   pip install sentence-transformers
