@@ -24,7 +24,10 @@ METRIC_DIR = RESULT_DIR / "metrics"
 DOC_DIR = ROOT / "docs"
 
 for _d in (RAW_DIR, PROC_DIR, MODEL_DIR, FIG_DIR, TAB_DIR, METRIC_DIR, DOC_DIR):
-    _d.mkdir(parents=True, exist_ok=True)
+    try:
+        _d.mkdir(parents=True, exist_ok=True)
+    except OSError:  # read-only filesystem (e.g. the API container); only the scripts need these folders
+        pass
 
 # --------------------------------------------------------------------------
 # Languages in scope

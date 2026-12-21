@@ -8,6 +8,39 @@ service domain.
 
 Name: Akshara.K &nbsp;&nbsp;|&nbsp;&nbsp; Reg. No.: 2403717673722003
 
+## Upgrade: honest evaluation, zero-shot router, API
+
+**The measurement that matters.** All 32 sentence templates appear in train, dev and test (only the slot fillers differ), so the
+supervised classifiers memorise templates. Holding out whole templates (4 folds, one template per domain each time):
+
+| | Provided split | Unseen templates |
+|---|---|---|
+| Native-script classifier (all languages) | 98.1% | **16.8%** |
+| English-pivot classifier | 100% | **18.2%** |
+| Language ID (ML) | | 100% (script cues, so it is fine) |
+| Chance | | 12.5% |
+
+The 100% results in `results/metrics/` therefore measure memorisation, not routing quality.
+
+**What I added** (`src/semantic_router.py`, `src/api.py`, `scripts/evaluate_semantic_router.py`): a zero-shot router that compares a
+multilingual sentence encoder (`intfloat/multilingual-e5-small`, free, local; set `MV_EMBED_MODEL` for `-base`, about 4 points better) with the
+domain descriptions in `config.py`. It uses no training data, so there is nothing to memorise. On all 1,919 synthetic rows:
+66.5% overall, 72.3% in native script (bn/hi/mr/or/ta/te 68-72%, English 84%), but **12-23% for romanised text**, so romanised messages are
+always handed to a person. A margin threshold calibrated on train+dev rows (target 85%) sends about 61% of test messages on at 82.8% accuracy
+and passes the rest to a human.
+
+**Limits, stated plainly.** The data is synthetic and templated. On the 14 hand-written probe sentences the zero-shot router got 36% (the
+old SVM got 64%) and routed only 5, 3 of them correctly; n=14 is far too small to rank them, but it means neither is ready to act
+unsupervised. Real labelled grievances are the missing ingredient. Treat `/route` as triage.
+
+```bash
+python scripts/evaluate_semantic_router.py     # reproduces the table, recalibrates the threshold
+python -m src.api                              # POST /route {"text": "..."}, GET /health
+python -m pytest tests -q                      # 9 tests, no model download needed
+```
+`/route` returns the language, `action` (`route` or `human`), the domain (null when a human should decide), the best guess and the confidence margin.
+The language-ID model is loaded only if its sha256 matches `models/MANIFEST.json`.
+
 ## Setup
 
 ```bash
