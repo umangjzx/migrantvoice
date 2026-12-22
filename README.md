@@ -41,6 +41,55 @@ python -m pytest tests -q                      # 9 tests, no model download need
 `/route` returns the language, `action` (`route` or `human`), the domain (null when a human should decide), the best guess and the confidence margin.
 The language-ID model is loaded only if its sha256 matches `models/MANIFEST.json`.
 
+## Architecture
+
+Two code paths share the language-ID step: the served `/route` API (zero-shot router) and the Phase I research pipeline (LID, then MT, then supervised classifiers) that the scripts evaluate.
+
+```mermaid
+flowchart LR
+    User["Client"] -->|"POST /route"| API["FastAPI app<br/>src/api.py"]
+    API --> LID["MLLidClassifier<br/>char n-gram TF-IDF + LinearSVC"]
+    Manifest["models/MANIFEST.json<br/>sha256 check"] -.->|"verifies before load"| LIDM[("lid_ml_model.joblib")]
+    LIDM --> LID
+    LID -->|"language"| Router["SemanticRouter<br/>src/semantic_router.py"]
+    Cfg[("models/semantic_router.json<br/>margin threshold")] --> Router
+    Desc["DOMAIN_DESCRIPTIONS<br/>config.py"] --> Router
+    Enc["sentence-transformers encoder<br/>multilingual-e5-small"] --> Router
+    Router -->|"margin ok"| Route["action: route + domain"]
+    Router -->|"low margin or romanised hi/bn/ta"| Human["action: human"]
+
+    subgraph phase1["Phase I evaluation pipeline"]
+        Scripts["scripts/*.py"] --> Data[("data/raw and data/processed")]
+        Data --> Pipe["MigrantVoicePipeline<br/>src/pipeline.py"]
+        Pipe --> PLID["LID"]
+        PLID --> MT["NLLBTranslator<br/>src/translation.py"]
+        MT --> EN["EnglishPivotClassifier"]
+        PLID --> NAT["MultilingualNativeClassifier"]
+        Pipe --> Results[("results/metrics and results/tables")]
+    end
+```
+
+```mermaid
+sequenceDiagram
+    participant C as Client
+    participant A as src/api.py
+    participant L as MLLidClassifier
+    participant R as SemanticRouter
+    C->>A: POST /route {text}
+    A->>L: predict(text)
+    L-->>A: language
+    A->>R: route(text, language)
+    R-->>A: action, domain, margin, reason
+    A-->>C: JSON with caveat
+```
+
+- `src/api.py`: FastAPI app (`GET /health`, `POST /route`); loads the LID model only if its sha256 matches `models/MANIFEST.json`.
+- `src/lid.py`: rule-based script detector and the ML language identifier.
+- `src/semantic_router.py`: zero-shot router comparing encoder embeddings with the domain descriptions in `config.py`; hands off to a human on low margin or romanised hi/bn/ta.
+- `src/pipeline.py`, `src/translation.py`, `src/classification.py`: Phase I LID, NLLB-200 translation and the two supervised classifiers.
+- `scripts/`: one script per stage, producing `data/`, `models/` and `results/`.
+- `Dockerfile` and `.github/workflows/ci.yml`: the API image (`python -m src.api`) and the pytest run.
+
 ## Setup
 
 ```bash
